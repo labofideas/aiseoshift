@@ -3,6 +3,7 @@ title: "GA4 for AI SEO: How to Set Up Tracking for AI-Influenced Traffic"
 description: How to configure Google Analytics 4 to track AI SEO performance. Custom channel groups, events, conversions, and reports for measuring AI-influenced traffic.
 deck: GA4 out of the box does not distinguish AI-influenced traffic from direct. With the right channel groups and events, you can surface what AI SEO is actually driving.
 pubDate: 2026-06-06
+updatedDate: 2026-12-01
 category: Strategy
 tags:
   - GA4
@@ -243,7 +244,7 @@ Done in this order, you will have a functioning AI SEO measurement system inside
 
 **Does GA4 track AI Overview clicks as a separate traffic source?**
 
-No. GA4 does not natively distinguish between a click from an AI Overview and a standard organic search click. Both arrive with the same source/medium attribution: `google / organic`. The only place where AI Overview click data is beginning to be separated is Google Search Console, which has been adding search type filters that isolate AI Overview impressions. In GA4, you proxy AI-influenced traffic through the custom channel groups and behavioral event patterns described in this guide rather than through a native source flag.
+No. GA4 does not natively distinguish between a click from an AI Overview and a standard organic search click. Both arrive with the same source/medium attribution: `google / organic`. The only place where AI click data is separated is Google Search Console, whose generative AI report has shown clicks and CTR for AI features since December 1, 2026 ([how to read them](/blog/search-console-ai-clicks-query-groups-impression-share/)). One exception: Google adds a googsrc=ai-uk parameter to clicks from AI features by users in the UK, which shows up in the landing page URL. In GA4, you proxy AI-influenced traffic through the custom channel groups and behavioral event patterns described in this guide rather than through a native source flag.
 
 **What is the best way to measure AI-influenced conversions in GA4?**
 
@@ -275,7 +276,7 @@ Yes, and this is exactly what the conversion tracking layer is designed to suppo
       "name": "Does GA4 track AI Overview clicks as a separate traffic source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. GA4 does not natively distinguish between a click from an AI Overview and a standard organic search click. Both arrive with the same source/medium attribution: google / organic. The only place where AI Overview click data is beginning to be separated is Google Search Console, which has been adding search type filters that isolate AI Overview impressions. In GA4, you proxy AI-influenced traffic through custom channel groups and behavioral event patterns rather than through a native source flag."
+        "text": "No. GA4 does not natively distinguish between a click from an AI Overview and a standard organic search click. Both arrive with the same source/medium attribution: google / organic. The only place where AI click data is separated is Google Search Console, whose generative AI report has shown clicks and CTR for AI features since December 1, 2026. One exception: Google adds a googsrc=ai-uk parameter to clicks from AI features by users in the UK, which shows up in the landing page URL. In GA4, you proxy AI-influenced traffic through custom channel groups and behavioral event patterns rather than through a native source flag."
       }
     },
     {
