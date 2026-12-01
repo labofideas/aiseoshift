@@ -2597,5 +2597,21 @@
 			"bytes": 70454,
 			"alt": "Thumbnail reading Firecrawl: web data for AI agents, showing a web page turning into clean markdown."
 		}
+	},
+	"search-console-ai-clicks-query-groups-impression-share": {
+		"hero": {
+			"src": "/images/posts/search-console-ai-clicks-query-groups-impression-share-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 51056,
+			"alt": "Thumbnail reading AI clicks are finally in GSC, with a mockup report card showing AI clicks, impressions and AI CTR tiles marked new."
+		},
+		"og": {
+			"src": "/images/posts/search-console-ai-clicks-query-groups-impression-share-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 67739,
+			"alt": "Thumbnail reading AI clicks are finally in GSC, with a mockup report card showing AI clicks, impressions and AI CTR tiles marked new."
+		}
 	}
 }
