@@ -23,6 +23,13 @@
       "id": "5dc89cd3973c4e0c82d324d9031fe8af"
     }
   ],
+  // aiseoshift.com's zone moved into the Wbcom Designs account (2026-11). The Worker is served
+  // from its own zone; the wbcomplugins.com route is the old Cloudflare for SaaS path, kept
+  // only until the DNS switch, then removed in a follow-up.
+  "routes": [
+    { "pattern": "aiseoshift.com/*", "zone_id": "cc0c03eb96aafcf449896e46328ca80f" },
+    { "pattern": "aiseoshift.com/*", "zone_id": "bae1b9bb5e885138f9553dc7ce81c85a" }
+  ],
   "observability": {
     "enabled": true
   },
