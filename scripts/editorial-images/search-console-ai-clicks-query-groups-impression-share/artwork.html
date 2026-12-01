@@ -1,0 +1,162 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#17171c}
+section{margin:20px}
+
+/* ---------- feature thumbnail ---------- */
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#0d0d10;color:#fff;padding:56px 64px}
+.thumb:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#ea5b2a44,transparent 46%),radial-gradient(circle at 6% 100%,#ffcf3f22,transparent 40%)}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px;color:#f2e9dc}.brand b{color:#ea5b2a}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#ffcf3f;color:#0d0d10;font:900 30px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 84px/.95 "Arial Black",Arial,sans-serif;letter-spacing:-4px;margin-top:22px;text-transform:uppercase;text-shadow:7px 7px 0 #000;max-width:640px}
+.thumb h1 span{color:#ea5b2a}
+.sub{position:absolute;left:64px;bottom:58px;font:700 30px Arial,sans-serif;color:#f2e9dc}.sub s{color:#ffcf3f;text-decoration:none}
+.panel{position:absolute;right:56px;top:120px;width:470px;background:#f7f3ec;color:#17171c;border-radius:18px;padding:26px 26px 22px;box-shadow:12px 12px 0 #000;transform:rotate(1.5deg)}
+.panel .t{font:700 18px Arial,sans-serif;color:#555;letter-spacing:1px;text-transform:uppercase}
+.tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
+.tile{border-radius:10px;padding:12px 12px 14px;color:#fff}
+.tile small{display:block;font:700 15px Arial,sans-serif;opacity:.9}
+.tile b{display:block;font:900 34px "Arial Black",Arial,sans-serif;margin-top:6px}
+.tile.c{background:#ea5b2a}.tile.i{background:#3d3d48}.tile.r{background:#e0a400;color:#0d0d10}
+.tile.new{outline:5px solid #ffcf3f;outline-offset:3px}
+.newtag{position:absolute;right:-22px;top:-26px;background:#ffcf3f;color:#0d0d10;font:900 26px "Arial Black",Arial,sans-serif;padding:8px 16px;transform:rotate(6deg);box-shadow:5px 5px 0 #000}
+.spark{margin-top:16px;height:150px}
+.mock{margin-top:8px;font:italic 14px Arial,sans-serif;color:#777}
+
+/* ---------- shared inline card style ---------- */
+.inl{width:1200px;height:700px;background:#f2e9dc;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+.inl h2 em{font-style:normal;color:#ea5b2a}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px}
+.stamp{position:absolute;right:52px;top:44px;background:#0d0d10;color:#ffcf3f;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.win{margin-top:22px;background:#fff;border-radius:14px;box-shadow:0 2px 0 #d8cfc2,8px 8px 0 #0d0d10;overflow:hidden}
+.bar{height:44px;background:#3d3d48;color:#fff;display:flex;align-items:center;padding:0 18px;font:700 16px Arial,sans-serif;gap:14px}
+.bar i{width:12px;height:12px;border-radius:50%;background:#ea5b2a;display:inline-block}
+.bar span{opacity:.75;font-weight:400}
+
+/* inline 1: report */
+.r1 .mtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid #eee}
+.mt{padding:16px 20px;color:#fff}
+.mt small{display:block;font:700 15px Arial,sans-serif;opacity:.92}
+.mt b{display:block;font:900 32px "Arial Black",Arial,sans-serif;margin-top:4px}
+.mt.c{background:#ea5b2a}.mt.i{background:#3d3d48}.mt.r{background:#e0a400;color:#0d0d10}.mt.o{background:#fff;color:#888}
+.mt .n{display:inline-block;margin-left:8px;background:#ffcf3f;color:#0d0d10;font:900 12px Arial,sans-serif;padding:3px 6px;border-radius:4px;vertical-align:middle}
+.r1 .chart{padding:10px 20px 0}
+.r1 table{width:100%;border-collapse:collapse;font:400 16px Arial,sans-serif}
+.r1 th{font:700 13px Arial,sans-serif;color:#777;text-transform:uppercase;letter-spacing:.5px;text-align:right;padding:8px 20px;border-bottom:1px solid #eee}
+.r1 th:first-child,.r1 td:first-child{text-align:left}
+.r1 td{padding:9px 20px;border-bottom:1px solid #f1f1f1;text-align:right}
+.r1 td.hi{color:#c2410c;font-weight:700}
+
+/* inline 2: query groups */
+.r2 .tabs{display:flex;gap:0;border-bottom:1px solid #eee;padding:0 18px}
+.r2 .tabs div{padding:14px 18px;font:700 16px Arial,sans-serif;color:#888}
+.r2 .tabs div.on{color:#ea5b2a;border-bottom:4px solid #ea5b2a}
+.r2 .cardtitle{padding:16px 22px 4px;font:700 19px Arial,sans-serif}
+.r2 .cardtitle span{font:400 15px Arial,sans-serif;color:#777;margin-left:8px}
+.qg{display:grid;grid-template-columns:1fr 150px 250px;align-items:center;padding:12px 22px;border-bottom:1px solid #f1f1f1;font:400 17px Arial,sans-serif}
+.qg.h{font:700 13px Arial,sans-serif;color:#777;text-transform:uppercase;letter-spacing:.5px;padding-top:8px;padding-bottom:8px}
+.qg .imp{text-align:right;padding-right:28px}
+.seg{display:flex;gap:4px;align-items:center}
+.seg i{flex:1;height:14px;border-radius:3px;background:#e9e4dc}
+.seg i.f{background:#ea5b2a}
+.seg em{font-style:normal;font:700 14px Arial,sans-serif;color:#555;margin-left:10px;width:74px}
+.seg.na i{background:#f3f0ea}
+.seg.na em{color:#aaa;font-weight:400}
+
+/* inline 3: matrix */
+.mx{position:relative;margin-top:26px;margin-left:70px;width:1010px;height:500px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px}
+.q{border-radius:14px;padding:22px 24px;box-shadow:6px 6px 0 #0d0d10}
+.q h3{font:900 25px "Arial Black",Arial,sans-serif;letter-spacing:-.5px}
+.q p{font:400 18px/1.35 Arial,sans-serif;margin-top:8px}
+.q .k{font:700 14px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;opacity:.75}
+.q1{background:#ffffff}.q2{background:#ea5b2a;color:#fff}.q3{background:#3d3d48;color:#fff}.q4{background:#ffcf3f}
+.axy{position:absolute;left:-62px;top:0;bottom:0;width:40px;display:flex;align-items:center;justify-content:center}
+.axy span{transform:rotate(-90deg);white-space:nowrap;font:700 17px Arial,sans-serif;color:#44444d;letter-spacing:1px;text-transform:uppercase}
+.axx{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font:700 17px Arial,sans-serif;color:#44444d;letter-spacing:1px;text-transform:uppercase}
+</style>
+
+<!-- ===================== FEATURE ===================== -->
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / SEARCH CONSOLE</div>
+  <div class="badge">DEC 2026 UPDATE</div>
+  <h1>AI clicks are <span>finally</span> in GSC</h1>
+  <div class="panel">
+    <div class="newtag">NEW</div>
+    <div class="t">Generative AI features report</div>
+    <div class="tiles">
+      <div class="tile c new"><small>AI clicks</small><b>1.3K</b></div>
+      <div class="tile i"><small>Impressions</small><b>212K</b></div>
+      <div class="tile r new"><small>AI CTR</small><b>0.6%</b></div>
+    </div>
+    <svg class="spark" viewBox="0 0 420 150" width="418" height="150">
+      <polyline fill="none" stroke="#3d3d48" stroke-width="5" stroke-linejoin="round" points="0,110 40,96 80,100 120,80 160,86 200,64 240,70 280,52 320,58 360,40 420,30"/>
+      <polyline fill="none" stroke="#ea5b2a" stroke-width="5" stroke-linejoin="round" points="0,138 40,134 80,136 120,128 160,130 200,122 240,124 280,116 320,118 360,110 420,104"/>
+    </svg>
+    <div class="mock">Mockup. Sample numbers.</div>
+  </div>
+  <div class="sub">Clicks, CTR, query groups and <s>impression share</s></div>
+</section>
+
+<!-- ===================== INLINE 1: report ===================== -->
+<section class="inl r1" id="inline1" style="height:640px">
+  <div class="stamp">Illustrative mockup, sample data</div>
+  <h2>The AI report now has <em>clicks and CTR</em></h2>
+  <p class="lede">Same layout as the main Performance report: toggle the totals, then slice by page, country or device.</p>
+  <div class="win">
+    <div class="bar"><i></i>Generative AI features <span>/ Search results / Last 3 months</span></div>
+    <div class="mtiles">
+      <div class="mt c"><small>Total clicks <span class="n">NEW</span></small><b>1,284</b></div>
+      <div class="mt i"><small>Total impressions</small><b>212,450</b></div>
+      <div class="mt r"><small>Average CTR <span class="n">NEW</span></small><b>0.6%</b></div>
+    </div>
+    <div class="chart">
+      <svg viewBox="0 0 1060 150" width="1056" height="150">
+        <g stroke="#eee" stroke-width="1"><line x1="0" y1="30" x2="1060" y2="30"/><line x1="0" y1="75" x2="1060" y2="75"/><line x1="0" y1="120" x2="1060" y2="120"/></g>
+        <polyline fill="none" stroke="#3d3d48" stroke-width="4" stroke-linejoin="round" points="0,100 80,94 160,98 240,84 320,88 400,70 480,76 560,62 640,66 720,52 800,56 880,44 960,48 1060,36"/>
+        <polyline fill="none" stroke="#ea5b2a" stroke-width="4" stroke-linejoin="round" points="0,132 80,130 160,131 240,126 320,127 400,122 480,124 560,118 640,120 720,114 800,116 880,110 960,112 1060,106"/>
+      </svg>
+    </div>
+    <table>
+      <tr><th>Page</th><th>AI clicks</th><th>AI impressions</th><th>AI CTR</th></tr>
+      <tr><td>/blog/how-to-track-ai-overviews/</td><td>412</td><td>38,900</td><td class="hi">1.06%</td></tr>
+      <tr><td>/blog/robots-txt-for-ai-crawlers/</td><td>205</td><td>51,300</td><td>0.40%</td></tr>
+      <tr><td>/glossary/ai-mode/</td><td>31</td><td>44,800</td><td>0.07%</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== INLINE 2: query groups ===================== -->
+<section class="inl r2" id="inline2" style="height:590px">
+  <div class="stamp">Illustrative mockup, sample data</div>
+  <h2>Query groups with <em>impression share</em></h2>
+  <p class="lede">Insights report, "Queries leading to your site". Topics, not single queries. Share is shown as a range.</p>
+  <div class="win">
+    <div class="bar"><i></i>Insights <span>/ Queries leading to your site</span></div>
+    <div class="tabs"><div>All search results</div><div class="on">Generative AI features</div></div>
+    <div class="cardtitle">Top query groups<span>Trending up and trending down are separate views</span></div>
+    <div class="qg h"><div>Query group</div><div class="imp">Impressions</div><div>Impression share</div></div>
+    <div class="qg"><div>tracking ai overview citations</div><div class="imp">18,400</div><div class="seg"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i><em>40–60%</em></div></div>
+    <div class="qg"><div>blocking ai crawlers with robots.txt</div><div class="imp">9,750</div><div class="seg"><i class="f"></i><i class="f"></i><i></i><i></i><i></i><em>20–40%</em></div></div>
+    <div class="qg"><div>ai mode vs ai overviews differences</div><div class="imp">6,120</div><div class="seg"><i class="f"></i><i></i><i></i><i></i><i></i><em>0–20%</em></div></div>
+    <div class="qg"><div>llms.txt setup for wordpress</div><div class="imp">2,980</div><div class="seg"><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i><em>60–80%</em></div></div>
+    <div class="qg"><div>schema markup for ai answers</div><div class="imp">84</div><div class="seg na"><i></i><i></i><i></i><i></i><i></i><em>under 100</em></div></div>
+  </div>
+</section>
+
+<!-- ===================== INLINE 3: matrix ===================== -->
+<section class="inl" id="inline3">
+  <h2>Read each page on <em>two numbers</em></h2>
+  <p class="lede">AI impressions and AI CTR, both from the Generative AI features report, filtered to one page.</p>
+  <div class="mx">
+    <div class="axy"><span>AI CTR &rarr;</span></div>
+    <div class="q q4"><div class="k">Low impressions, high CTR</div><h3>Under-shown winner</h3><p>People click when they see it. Widen the topic coverage so it gets cited for more query groups.</p></div>
+    <div class="q q1"><div class="k">High impressions, high CTR</div><h3>Protect it</h3><p>Study why it earns the click, keep it current, copy the pattern to sibling pages.</p></div>
+    <div class="q q3"><div class="k">Low impressions, low CTR</div><h3>Not in the conversation</h3><p>Check the query groups list. If the topic matters, write something non-commodity. If not, leave it.</p></div>
+    <div class="q q2"><div class="k">High impressions, low CTR</div><h3>Cited, not clicked</h3><p>The answer already satisfies people. Add what the summary cannot: data, tools, first-hand tests.</p></div>
+    <div class="axx">AI impressions &rarr;</div>
+  </div>
+</section>
+</html>

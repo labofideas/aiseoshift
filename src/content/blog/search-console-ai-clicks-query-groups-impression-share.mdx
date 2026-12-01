@@ -1,0 +1,149 @@
+---
+title: "Search Console Now Shows AI Clicks: How to Read AI CTR, Query Groups and Impression Share"
+description: "On December 1, 2026 Google added clicks, CTR, AI query groups and impression share to Search Console's generative AI reports. What each metric means, what is still missing, and a weekly routine to act on it."
+deck: "For two years the honest answer to 'is AI Mode sending us traffic?' was 'we can only estimate.' Search Console now gives a real click number for AI Overviews and AI Mode, plus topic-level visibility. Here is how to read it without fooling yourself."
+pubDate: 2026-12-01
+category: Playbooks
+tags:
+  - Google Search Console
+  - AI clicks
+  - AI Overviews
+  - AI Mode
+  - Impression share
+author: Shashank Dubey
+featured: false
+faqs:
+  - q: "Does Google Search Console show clicks from AI Overviews and AI Mode now?"
+    a: "Yes. Google announced on December 1, 2026 that the generative AI performance reports for Search and Discover now include clicks and average CTR alongside impressions. Google said the click data is rolling out to sites globally, so some properties may see it a few days later than others."
+  - q: "What is a query group in Search Console?"
+    a: "A query group is a set of semantically similar searches that Google bundles into one topic. Google says AI searches are so often one-of-a-kind that it cannot show individual queries and still meet its privacy standards, so the new Generative AI features card in the Insights report shows groups instead. Each group lists impressions and impression share, split into top, trending up and trending down views."
+  - q: "What does AI impression share mean?"
+    a: "Google defines it as the percentage of generative AI responses for a query group that included at least one link to your property, out of all generative AI responses for the queries in that group. It is shown as one of five ranges, 0 to 20 percent up to 80 to 100 percent, and only for query groups with more than 100 impressions."
+  - q: "What is a good CTR from AI Overviews and AI Mode?"
+    a: "There is no benchmark yet, and anyone quoting one this week is quoting a handful of sites. Early public numbers range from about 0.1 percent posted by a recipe publisher to 0.48 percent for one site with 1.34 million AI impressions. Google says that among sites with daily AI impressions, half see a higher CTR from AI features than from Search overall. Compare your pages against each other, not against someone else's average."
+  - q: "Can I get AI clicks through the Search Console API?"
+    a: "Neither of Google's December 1 posts mentions the Search Console API. Plan on reading AI clicks, query groups and impression share in the Search Console interface until Google documents an API field for them."
+  - q: "What is the googsrc=ai-uk parameter?"
+    a: "Google's traffic documentation says that when users in the United Kingdom click a link in a Search generative AI feature, such as AI Overviews, AI Mode or generative AI features in Discover, Google adds googsrc=ai-uk to the URL. It only applies to UK users, so it identifies a slice of AI traffic in analytics, not all of it."
+---
+
+For two years, every SEO dashboard had the same hole in it. You could see that AI Overviews and AI Mode were showing your pages. You could not see whether anyone clicked.
+
+That changed on December 1, 2026.
+
+Google's Search Central blog [announced four Search Console updates](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) the same morning Danny Sullivan published [a post on being "heard" in AI search](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation). The headline item is simple: the generative AI performance reports now have clicks and CTR. The more interesting item is quieter. Google now groups the searches you appear for into topics and tells you what share of those AI answers include you.
+
+Everything below comes from Google's two posts, its [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [Search Engine Roundtable's write-up](https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html) and what site owners shared on X in the first 24 hours. The report visuals in this post are coded mockups with sample numbers, so you can see the layout. They are not screenshots of a real account.
+
+## Key takeaways
+
+- **AI clicks and CTR are live.** Both the Search and Discover generative AI reports now show clicks and average CTR next to impressions. Google says it is rolling out to sites globally.
+- **You get topics, not queries.** The Insights report has a new Generative AI features card with query groups and impression share. Google says individual AI queries are too unique to show without breaking its privacy rules. This part rolls out "over the coming weeks."
+- **Impression share is a range, not a number.** Five bands, 0 to 20 percent through 80 to 100 percent, and only for groups above 100 impressions.
+- **Early CTRs are low.** Public examples so far sit between roughly 0.1 and 0.5 percent. Google's own line is that half of sites with daily AI impressions see a higher CTR from AI features than from Search overall. Both can be true.
+- **The useful move is per page.** Plot AI impressions against AI CTR for each page. That one view tells you what to protect, what to fix and what to ignore.
+
+## What Google actually shipped
+
+Four things, in Google's order.
+
+| Update | Where you find it | Status on Dec 1, 2026 |
+| --- | --- | --- |
+| AI clicks and average CTR | Generative AI performance report, Search and Discover | Rolling out to sites globally |
+| AI query groups and impression share | Insights report, "Queries leading to your site", new Generative AI features card | Rolling out over the coming weeks |
+| Generative AI reporting for platform properties | YouTube, Instagram, TikTok and X properties you have verified | Live, with query groups following the Insights rollout |
+| Property groups | Top of the property selector, built automatically from related web and platform properties | Gradual rollout |
+
+Two smaller details matter too.
+
+Google added a section on the `googsrc=ai-uk` parameter to its [traffic identification docs](https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic#ai-features). When someone in the UK clicks a link in an AI Overview, AI Mode or Discover's generative AI features, Google appends it to the URL. That gives UK sites a filter they can use in analytics, on top of the setup in our [GA4 for AI SEO tracking guide](/blog/ga4-for-ai-seo-tracking/). It does not tag anyone else's AI clicks.
+
+And Barry Schwartz points out that the UK competition regulator's August 2026 conduct requirements told Google to provide impressions, clicks and CTR for search AI features. That mandate is UK only. Google shipped the data worldwide anyway.
+
+## How to read the new clicks and CTR
+
+<img src="/images/posts/search-console-ai-clicks-query-groups-impression-share-inline-1.webp" alt="Mockup of the Search Console generative AI features report with new Total clicks and Average CTR tiles next to Total impressions, a trend chart, and a table of three pages with AI clicks, AI impressions and AI CTR. Labeled as sample data." width="1200" height="640" loading="lazy" />
+
+Google's help doc defines the three metrics plainly. A click is a user clicking through to your site from a generative AI feature in Search. An impression is a link to your site being shown in one. CTR is clicks divided by impressions. The report works like the main Performance report: toggle the totals above the chart, then slice by the usual dimensions.
+
+Three cautions before you put this in a client deck.
+
+**The number starts now.** Clicks were not shown in this report before December 1. Do not compare this month's AI clicks to "last quarter's AI clicks" from an estimate. Those were guesses. This is a count.
+
+**An impression here is not a page-one ranking.** One AI answer can show many links, and the user may never scroll to yours. A low CTR in AI features does not mean the same thing as a low CTR at position 3. (Search Console also [counts every AI Overview link as one position](/blog/ai-overview-single-position-search-console/), which is another reason not to read these numbers like classic rankings.)
+
+**The total hides the story.** A site average blends the page that answers a question better than the summary with the glossary page the summary replaced. Always go to the Pages table.
+
+That last point is where the action is.
+
+## The early numbers are small. That is the point.
+
+Two site owners posted real figures within hours.
+
+[Walid (@WalidBou07)](https://x.com/WalidBou07/status/2127843671978766418) shared numbers for one of his sites: 1.34 million AI impressions and 6.4 thousand clicks, a 0.48 percent CTR. In replies to Barry Schwartz, the recipe publisher [Inspired Taste](https://x.com/inspiredtaste/status/2127805472774430783) posted a CTR of 0.1 percent for the past 16 months and blamed what it called "Frankenstein recipe" AI Overviews.
+
+Google's framing points the other way. Its announcement says AI features send "billions of clicks to the web every week," and that among sites with daily AI impressions, 50 percent see a higher CTR from those features than from Search overall.
+
+These do not cancel out. A recipe site and a niche B2B blog live in different worlds. Google's statistic says half of sites beat their own Search CTR. It says nothing about how big either number is.
+
+So stop looking for an industry benchmark. There isn't one yet. Your own pages are the benchmark.
+
+## Query groups and impression share
+
+<img src="/images/posts/search-console-ai-clicks-query-groups-impression-share-inline-2.webp" alt="Mockup of the Search Console Insights report showing the Generative AI features tab with top query groups, their AI impressions, and impression share drawn as five-segment bars from 0 to 20 percent up to 60 to 80 percent, with one low-volume group shown without a share. Labeled as sample data." width="1200" height="590" loading="lazy" />
+
+This is the part SEOs will argue about.
+
+Google's reason for not showing queries is that AI searches are longer and more conversational, and "so many of these queries are one-of-a-kind." Its fix is to group similar queries into topics. The "Queries leading to your site" section in Insights now has two cards: All search results and Generative AI features. The new card shows top, trending up and trending down groups.
+
+Each group gets two numbers.
+
+- **Impressions:** total AI impressions across the queries in that group.
+- **Impression share:** the percentage of AI responses for that group that included at least one link to your property, out of all AI responses for those queries. Shown in five bands, and only when the group has more than 100 impressions.
+
+Read impression share as a share of the conversation, not a ranking. A group at 60 to 80 percent means you are in most of the AI answers on that topic. A group at 0 to 20 percent with big impressions means the topic is busy and you are a bit player in it.
+
+The gap Danny Sullivan points to is the one I would check first: the topics that are missing. If a subject you consider core to your business is not in the list at all, the report is telling you something no rank tracker will.
+
+You lose query-level detail. You gain something the old Performance report never gave you: a denominator. For the first time, Google tells you how often you were in the AI answer, not only how often you were shown.
+
+## A per-page routine: two numbers, four moves
+
+<img src="/images/posts/search-console-ai-clicks-query-groups-impression-share-inline-3.webp" alt="Two-by-two matrix with AI impressions on the horizontal axis and AI CTR on the vertical axis. High impressions and high CTR: protect it. Low impressions and high CTR: under-shown winner, widen coverage. High impressions and low CTR: cited, not clicked, add what the summary cannot. Low impressions and low CTR: not in the conversation." width="1200" height="700" loading="lazy" />
+
+Google's updated guide gives two tips: study pages with a relatively high AI CTR to learn what they do differently, and use Compare mode to separate pages that earn impressions and clicks steadily from ones that spike and fade. I would turn that into a weekly pass.
+
+1. **Export the Pages table** from the Generative AI features report for the last 28 days. Keep pages above a minimum of AI impressions so tiny numbers do not wreck the CTR column. A floor of around 1,000 is a sensible start on a mid-size site.
+2. **Plot AI impressions against AI CTR.** Split each axis at your own site median, not a number from Twitter.
+3. **Act by quadrant.**
+   - *High impressions, high CTR.* Protect it. Note what the page offers that a summary cannot, and keep it current.
+   - *High impressions, low CTR.* You are cited and skipped. The answer already does the job. Add what it cannot carry: your own test data, a calculator, a template, screenshots of a real process. Commodity explanations lose the click here. Our [zero-click search strategy](/blog/zero-click-search-strategy/) and [AI Overviews optimization guide](/blog/how-to-optimize-for-google-ai-overviews/) go deeper on this quadrant.
+   - *Low impressions, high CTR.* People want it when they see it. Find the related query groups where you are absent and cover them, on this page or on a sibling.
+   - *Low impressions, low CTR.* Check the query groups list. If the topic matters, it needs something genuinely new. If it does not, leave it alone.
+4. **Use Compare mode monthly**, not weekly. AI visibility moves around more than classic rankings, and a one-week dip on a seasonal page is noise.
+5. **Cross-check one quadrant in the real SERP.** Run the top questions for a "cited, not clicked" page in AI Mode and read the answer. If it reproduces your page's main point in two lines, that is your problem in plain view. For more than a handful of queries, use one of the [AI Overview tracking tools](/blog/ai-overview-tracking-tools/) instead of checking by hand.
+
+Walid's post describes a longer version of this, where an agent ranks low-CTR pages, rewrites their queries as questions, checks live AI answers and ChatGPT, and scrapes the pages cited instead of you. It is a sensible workflow. You do not need any particular paid tool to run the first three steps. A Search Console export and a spreadsheet will get you there, and an agent like the one in our [GSC reporting agent guide](/blog/gsc-reporting-agent-claude-code/) can do the sorting.
+
+## What is still missing
+
+Plenty.
+
+- **No individual AI queries.** Query groups are the ceiling, and Google gave a privacy reason, so do not expect this to change soon.
+- **No exact impression share.** Five bands, and nothing below 100 impressions.
+- **No split between AI Overviews and AI Mode** in Google's announcement. The help docs describe them together as Search AI features.
+- **No mention of the API.** Neither post mentions the Search Console API. Plan on manual exports for now.
+- **No position.** Neither post describes a position metric for AI features, and "position" inside a generated answer would be a strange number anyway.
+- **Rollout lag.** Query groups and property groups are rolling out over weeks. If you do not see them, that is probably why.
+
+## What this means for older advice
+
+If you followed our earlier guides, two things change.
+
+The four estimation methods in [how to estimate AI Mode clicks](/blog/how-to-estimate-ai-mode-clicks/) were built for a report with no clicks. You now have the real count for Search AI features, so use the estimates only to backfill months before December 2026.
+
+Our earlier take on [AI clicks in Search Console](/blog/ai-clicks-search-console/) argued that impressions are the visibility signal and clicks are the softer one. That still holds, and now both numbers are real. The routine in our [AI performance report guide](/blog/google-search-console-ai-performance-report/) still works too. Add AI CTR as a column and the quadrant pass above as a monthly step.
+
+The bigger shift is in how you report AI search to a boss or client. Until last week, AI visibility was a story told with impressions and screenshots. It now has clicks, a CTR and a share of the conversation by topic.
+
+Report all three. Do not let a low CTR become the only number anyone remembers.
