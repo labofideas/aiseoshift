@@ -2613,5 +2613,18 @@
 			"bytes": 67739,
 			"alt": "Thumbnail reading AI clicks are finally in GSC, with a mockup report card showing AI clicks, impressions and AI CTR tiles marked new."
 		}
+	},
+	"ai-citation-generators": {
+		"hero": {
+			"src": "/images/posts/ai-citation-generators-hero.webp",
+			"alt": "Library research desk with books and notes for citations",
+			"photographer": "Ron Lach",
+			"photographerUrl": "https://www.pexels.com/@ron-lach",
+			"sourceName": "Pexels",
+			"sourceUrl": "https://www.pexels.com/photo/woman-in-black-crew-neck-t-shirt-sitting-at-the-table-8085266/",
+			"width": 1200,
+			"height": 675,
+			"bytes": 74696
+		}
 	}
 }
