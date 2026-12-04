@@ -1,0 +1,82 @@
+{
+ "best-ai-headshot-generators": {
+  "topic": "AI Headshot Generators",
+  "count": 10,
+  "tools": [
+   "Aragon AI",
+   "BetterPic",
+   "HeadshotPro",
+   "Secta AI"
+  ]
+ },
+ "best-ai-tools-for-business": {
+  "topic": "AI Tools for Business",
+  "count": 13,
+  "tools": [
+   "ChatGPT Business",
+   "Microsoft 365 Copilot",
+   "Gemini for Workspace",
+   "Claude Team"
+  ]
+ },
+ "best-ai-tools-for-website-design": {
+  "topic": "AI Tools for Website Design",
+  "count": 10,
+  "tools": [
+   "Relume",
+   "Uizard",
+   "Framer",
+   "Figma"
+  ]
+ },
+ "best-ai-photo-editors": {
+  "topic": "AI Photo Editors",
+  "count": 13,
+  "tools": [
+   "Adobe Photoshop",
+   "Adobe Lightroom",
+   "Luminar Neo",
+   "Topaz Photo AI"
+  ]
+ },
+ "best-vibe-coding-tools": {
+  "topic": "Vibe Coding Tools",
+  "count": 10,
+  "tools": [
+   "Lovable",
+   "Bolt",
+   "Replit",
+   "v0"
+  ]
+ },
+ "best-ai-music-video-generators": {
+  "topic": "AI Music Video Generators",
+  "count": 7,
+  "tools": [
+   "Solmi AI",
+   "freebeat",
+   "OpenArt (Director)",
+   "Neural Frames"
+  ]
+ },
+ "best-ai-video-enhancers": {
+  "topic": "AI Video Enhancers",
+  "count": 10,
+  "tools": [
+   "Topaz Video AI",
+   "VideoProc Converter AI",
+   "HitPaw VikPea",
+   "Winxvideo AI"
+  ]
+ },
+ "best-ai-avatar-generators": {
+  "topic": "AI Avatar Generators",
+  "count": 10,
+  "tools": [
+   "Lensa AI",
+   "Leonardo AI",
+   "Midjourney",
+   "Adobe Firefly"
+  ]
+ }
+}
