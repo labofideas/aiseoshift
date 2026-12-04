@@ -2626,5 +2626,133 @@
 			"height": 675,
 			"bytes": 74696
 		}
+	},
+	"best-ai-video-enhancers": {
+		"hero": {
+			"src": "/images/posts/best-ai-video-enhancers-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40890,
+			"alt": "Thumbnail for the 10 best AI Video Enhancers in 2027, listing Topaz Video AI, VideoProc Converter AI, HitPaw VikPea at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-video-enhancers-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 56126,
+			"alt": "Thumbnail for the 10 best AI Video Enhancers in 2027, listing Topaz Video AI, VideoProc Converter AI, HitPaw VikPea at the top."
+		}
+	},
+	"best-ai-avatar-generators": {
+		"hero": {
+			"src": "/images/posts/best-ai-avatar-generators-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 39560,
+			"alt": "Thumbnail for the 10 best AI Avatar Generators in 2027, listing Lensa AI, Leonardo AI, Midjourney at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-avatar-generators-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 55422,
+			"alt": "Thumbnail for the 10 best AI Avatar Generators in 2027, listing Lensa AI, Leonardo AI, Midjourney at the top."
+		}
+	},
+	"best-ai-headshot-generators": {
+		"hero": {
+			"src": "/images/posts/best-ai-headshot-generators-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40038,
+			"alt": "Thumbnail for the 10 best AI Headshot Generators in 2027, listing Aragon AI, BetterPic, HeadshotPro at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-headshot-generators-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 56121,
+			"alt": "Thumbnail for the 10 best AI Headshot Generators in 2027, listing Aragon AI, BetterPic, HeadshotPro at the top."
+		}
+	},
+	"best-ai-tools-for-business": {
+		"hero": {
+			"src": "/images/posts/best-ai-tools-for-business-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 43832,
+			"alt": "Thumbnail for the 13 best AI Tools for Business in 2027, listing ChatGPT Business, Microsoft 365 Copilot, Gemini for Workspace at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tools-for-business-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 58774,
+			"alt": "Thumbnail for the 13 best AI Tools for Business in 2027, listing ChatGPT Business, Microsoft 365 Copilot, Gemini for Workspace at the top."
+		}
+	},
+	"best-ai-tools-for-website-design": {
+		"hero": {
+			"src": "/images/posts/best-ai-tools-for-website-design-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 37592,
+			"alt": "Thumbnail for the 10 best AI Tools for Website Design in 2027, listing Relume, Uizard, Framer at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tools-for-website-design-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 51753,
+			"alt": "Thumbnail for the 10 best AI Tools for Website Design in 2027, listing Relume, Uizard, Framer at the top."
+		}
+	},
+	"best-ai-photo-editors": {
+		"hero": {
+			"src": "/images/posts/best-ai-photo-editors-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40006,
+			"alt": "Thumbnail for the 13 best AI Photo Editors in 2027, listing Adobe Photoshop, Adobe Lightroom, Luminar Neo at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-photo-editors-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 54628,
+			"alt": "Thumbnail for the 13 best AI Photo Editors in 2027, listing Adobe Photoshop, Adobe Lightroom, Luminar Neo at the top."
+		}
+	},
+	"best-vibe-coding-tools": {
+		"hero": {
+			"src": "/images/posts/best-vibe-coding-tools-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 35758,
+			"alt": "Thumbnail for the 10 best Vibe Coding Tools in 2027, listing Lovable, Bolt, Replit at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-vibe-coding-tools-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 49938,
+			"alt": "Thumbnail for the 10 best Vibe Coding Tools in 2027, listing Lovable, Bolt, Replit at the top."
+		}
+	},
+	"best-ai-music-video-generators": {
+		"hero": {
+			"src": "/images/posts/best-ai-music-video-generators-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40374,
+			"alt": "Thumbnail for the 7 best AI Music Video Generators in 2027, listing Solmi AI, freebeat, OpenArt (Director) at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-music-video-generators-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 55729,
+			"alt": "Thumbnail for the 7 best AI Music Video Generators in 2027, listing Solmi AI, freebeat, OpenArt (Director) at the top."
+		}
 	}
 }
