@@ -78,5 +78,85 @@
    "Midjourney",
    "Adobe Firefly"
   ]
+ },
+ "best-ai-voice-changers": {
+  "topic": "AI Voice Changers",
+  "count": 10,
+  "tools": [
+   "Voicemod",
+   "Voice.ai",
+   "HitPaw VoicePea",
+   "iMyFone MagicMic"
+  ]
+ },
+ "best-ai-app-builders": {
+  "topic": "AI App Builders",
+  "count": 13,
+  "tools": [
+   "Bubble",
+   "FlutterFlow",
+   "Glide",
+   "Softr"
+  ]
+ },
+ "best-ai-code-review-tools": {
+  "topic": "AI Code Review Tools",
+  "count": 10,
+  "tools": [
+   "CodeRabbit",
+   "GitHub Copilot Code Review",
+   "Qodo Merge",
+   "Greptile"
+  ]
+ },
+ "best-ai-tools-for-project-management": {
+  "topic": "AI Tools for Project Management",
+  "count": 10,
+  "tools": [
+   "ClickUp",
+   "Asana",
+   "monday.com",
+   "Wrike"
+  ]
+ },
+ "best-ai-tools-for-students": {
+  "topic": "AI Tools for Students",
+  "count": 13,
+  "tools": [
+   "ChatGPT",
+   "Perplexity",
+   "Gemini Notebook (NotebookLM)",
+   "Notion AI"
+  ]
+ },
+ "best-ai-tools-for-teachers": {
+  "topic": "AI Tools for Teachers",
+  "count": 13,
+  "tools": [
+   "MagicSchool AI",
+   "Brisk Teaching",
+   "Diffit",
+   "Formative"
+  ]
+ },
+ "best-ai-investing-tools": {
+  "topic": "AI Investing Tools",
+  "count": 10,
+  "tools": [
+   "Simply Wall St",
+   "TipRanks",
+   "Seeking Alpha",
+   "Danelfin"
+  ]
+ },
+ "best-ai-tutors": {
+  "topic": "AI Tutors",
+  "count": 10,
+  "tools": [
+   "Khanmigo",
+   "Gemini Guided Learning",
+   "Synthesis Tutor",
+   "Photomath"
+  ]
  }
 }

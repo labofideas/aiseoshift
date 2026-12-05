@@ -2754,5 +2754,133 @@
 			"bytes": 55729,
 			"alt": "Thumbnail for the 7 best AI Music Video Generators in 2027, listing Solmi AI, freebeat, OpenArt (Director) at the top."
 		}
+	},
+	"best-ai-voice-changers": {
+		"hero": {
+			"src": "/images/posts/best-ai-voice-changers-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40222,
+			"alt": "Thumbnail for the 10 best AI Voice Changers in 2027, listing Voicemod, Voice.ai, HitPaw VoicePea at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-voice-changers-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 54529,
+			"alt": "Thumbnail for the 10 best AI Voice Changers in 2027, listing Voicemod, Voice.ai, HitPaw VoicePea at the top."
+		}
+	},
+	"best-ai-app-builders": {
+		"hero": {
+			"src": "/images/posts/best-ai-app-builders-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 35518,
+			"alt": "Thumbnail for the 13 best AI App Builders in 2027, listing Bubble, FlutterFlow, Glide at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-app-builders-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 49670,
+			"alt": "Thumbnail for the 13 best AI App Builders in 2027, listing Bubble, FlutterFlow, Glide at the top."
+		}
+	},
+	"best-ai-code-review-tools": {
+		"hero": {
+			"src": "/images/posts/best-ai-code-review-tools-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 41480,
+			"alt": "Thumbnail for the 10 best AI Code Review Tools in 2027, listing CodeRabbit, GitHub Copilot Code Review, Qodo Merge at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-code-review-tools-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 56425,
+			"alt": "Thumbnail for the 10 best AI Code Review Tools in 2027, listing CodeRabbit, GitHub Copilot Code Review, Qodo Merge at the top."
+		}
+	},
+	"best-ai-tools-for-project-management": {
+		"hero": {
+			"src": "/images/posts/best-ai-tools-for-project-management-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 40208,
+			"alt": "Thumbnail for the 10 best AI Tools for Project Management in 2027, listing ClickUp, Asana, monday.com at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tools-for-project-management-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 55071,
+			"alt": "Thumbnail for the 10 best AI Tools for Project Management in 2027, listing ClickUp, Asana, monday.com at the top."
+		}
+	},
+	"best-ai-tools-for-students": {
+		"hero": {
+			"src": "/images/posts/best-ai-tools-for-students-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 41746,
+			"alt": "Thumbnail for the 13 best AI Tools for Students in 2027, listing ChatGPT, Perplexity, Gemini Notebook (NotebookLM) at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tools-for-students-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 57292,
+			"alt": "Thumbnail for the 13 best AI Tools for Students in 2027, listing ChatGPT, Perplexity, Gemini Notebook (NotebookLM) at the top."
+		}
+	},
+	"best-ai-tools-for-teachers": {
+		"hero": {
+			"src": "/images/posts/best-ai-tools-for-teachers-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 39822,
+			"alt": "Thumbnail for the 13 best AI Tools for Teachers in 2027, listing MagicSchool AI, Brisk Teaching, Diffit at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tools-for-teachers-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 55189,
+			"alt": "Thumbnail for the 13 best AI Tools for Teachers in 2027, listing MagicSchool AI, Brisk Teaching, Diffit at the top."
+		}
+	},
+	"best-ai-investing-tools": {
+		"hero": {
+			"src": "/images/posts/best-ai-investing-tools-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 39116,
+			"alt": "Thumbnail for the 10 best AI Investing Tools in 2027, listing Simply Wall St, TipRanks, Seeking Alpha at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-investing-tools-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 53433,
+			"alt": "Thumbnail for the 10 best AI Investing Tools in 2027, listing Simply Wall St, TipRanks, Seeking Alpha at the top."
+		}
+	},
+	"best-ai-tutors": {
+		"hero": {
+			"src": "/images/posts/best-ai-tutors-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 37560,
+			"alt": "Thumbnail for the 10 best AI Tutors in 2027, listing Khanmigo, Gemini Guided Learning, Synthesis Tutor at the top."
+		},
+		"og": {
+			"src": "/images/posts/best-ai-tutors-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 50562,
+			"alt": "Thumbnail for the 10 best AI Tutors in 2027, listing Khanmigo, Gemini Guided Learning, Synthesis Tutor at the top."
+		}
 	}
 }
