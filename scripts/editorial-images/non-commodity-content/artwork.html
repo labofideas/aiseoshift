@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#141416}
+section{margin:20px}
+
+/* ---------- feature ---------- */
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#FBF6EE;padding:56px 64px}
+.thumb:before{content:'';position:absolute;right:-140px;bottom:-160px;width:760px;height:760px;border-radius:50%;background:#EA5B2A1f}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px}.brand b{color:#EA5B2A}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#141416;color:#FBF6EE;font:900 28px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 80px/.98 "Arial Black",Arial,sans-serif;letter-spacing:-3px;margin-top:26px;text-transform:uppercase;max-width:600px}
+.thumb h1 span{color:#EA5B2A}
+.sub{position:absolute;left:64px;bottom:56px;font:700 28px Arial,sans-serif;max-width:560px}.sub s{color:#EA5B2A;text-decoration:none}
+.card{position:absolute;width:440px;border-radius:18px;padding:24px 26px}
+.card .k{font:700 15px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;opacity:.75}
+.card b{display:block;font:900 32px/1.08 "Arial Black",Arial,sans-serif;margin-top:10px}
+.card ul{list-style:none;margin-top:14px}
+.card li{height:12px;border-radius:6px;margin-top:10px}
+.c1{right:150px;top:84px;background:#d9d6d0;color:#55555c;transform:rotate(-4deg)}
+.c1 li{background:#c2beb6}
+.c2{right:70px;top:330px;background:#EA5B2A;color:#fff;transform:rotate(3deg);box-shadow:12px 12px 0 #141416}
+.c2 .ph{display:flex;gap:8px;margin-top:14px}.c2 .ph i{flex:1;height:58px;border-radius:8px;background:#ffffff55}
+.tag{position:absolute;z-index:5;font:900 22px "Arial Black",Arial,sans-serif;padding:8px 14px;letter-spacing:1px}
+.t1{right:470px;top:60px;background:#55555c;color:#fff;transform:rotate(-8deg)}
+.t2{right:430px;top:272px;background:#141416;color:#FBF6EE;transform:rotate(6deg)}
+.lbl{position:absolute;right:64px;bottom:24px;font:italic 15px Arial,sans-serif;color:#777}
+
+/* ---------- inline 1 ---------- */
+.inl{width:1200px;height:560px;background:#FBF6EE;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+.inl h2 em{font-style:normal;color:#EA5B2A}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px}
+.stamp{position:absolute;right:52px;top:44px;background:#141416;color:#FBF6EE;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.two{display:grid;grid-template-columns:1fr 70px 1fr;align-items:stretch;margin-top:26px}
+.ol{border-radius:16px;padding:24px 26px}
+.ol .k{font:700 14px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.ol h3{font:900 26px/1.12 "Arial Black",Arial,sans-serif;margin-top:8px}
+.ol ol{margin:16px 0 0 22px;font:400 18px/1.45 Arial,sans-serif}
+.ol li{margin-top:4px}
+.ol.a{background:#e4e1db;color:#55555c}
+.ol.b{background:#fff;border:4px solid #EA5B2A;box-shadow:8px 8px 0 #141416}
+.ol.b .k{color:#EA5B2A}
+.ol.b li b{color:#141416}
+.ol.b li span{color:#8a8a92}
+.mid{display:flex;align-items:center;justify-content:center;font:900 44px Arial,sans-serif}
+.foot{margin-top:18px;display:grid;grid-template-columns:1fr 70px 1fr;font:700 17px Arial,sans-serif}
+.foot .x{color:#8a8a92}.foot .y{color:#EA5B2A}
+</style>
+
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / CONTENT</div>
+  <div class="badge">GOOGLE'S AI GUIDE</div>
+  <h1>Generic tips posts are <span>commodity</span> content</h1>
+  <div class="tag t1">COMMODITY</div>
+  <div class="card c1"><div class="k">Any cafe could write</div><b>10 Tips for the Perfect Latte</b><ul><li></li><li style="width:85%"></li><li style="width:70%"></li></ul></div>
+  <div class="tag t2">FIRST-HAND</div>
+  <div class="card c2"><div class="k">Only your cafe can write</div><b>We Tested 4 Oat Milks. Only 1 Didn't Split.</b><div class="ph"><i></i><i></i><i></i></div></div>
+  <div class="sub">Write the post <s>only you</s> could write.</div>
+  <div class="lbl">Illustration</div>
+</section>
+
+<section class="inl" id="inline1">
+  <div class="stamp">Illustration</div>
+  <h2>Same topic, <em>different source</em></h2>
+  <p class="lede">A cafe's blog post outline, before and after. Bracketed parts come from the owner's own test.</p>
+  <div class="two">
+    <div class="ol a">
+      <div class="k">Before: commodity</div>
+      <h3>10 Tips for the Perfect Latte at Home</h3>
+      <ol><li>Use fresh beans</li><li>Grind just before brewing</li><li>Steam milk to the right temperature</li><li>Use filtered water</li><li>Clean your machine</li><li>...five more anyone could list</li></ol>
+    </div>
+    <div class="mid">&rarr;</div>
+    <div class="ol b">
+      <div class="k">After: first-hand</div>
+      <h3>We Tested [4] Oat Milks on Our Machine. Only [1] Didn't Split.</h3>
+      <ol><li><b>Why we tested</b> <span>[the complaint that started it]</span></li><li><b>How we tested</b> <span>[brands, temperature, drinks]</span></li><li><b>What happened</b> <span>[your foam photos]</span></li><li><b>What we serve now</b> <span>[choice, cost per drink]</span></li><li><b>Tips for home</b> <span>[earned by the test]</span></li></ol>
+    </div>
+  </div>
+  <div class="foot"><div class="x">Could ChatGPT write it without visiting? Yes.</div><div></div><div class="y">Could ChatGPT write it without visiting? No.</div></div>
+</section>
+</html>

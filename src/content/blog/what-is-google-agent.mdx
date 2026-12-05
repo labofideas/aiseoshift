@@ -1,0 +1,138 @@
+---
+title: "What Is Google-Agent? Why Your Bot Blocker May Stop It"
+description: "Google-Agent acts for users and generally ignores robots.txt. How to verify it and why CDNs and CAPTCHAs block it, per Google's November 17, 2026 guide."
+deck: "Google now documents an agent that browses websites and performs actions for a user, and it has published a guide on letting it through your firewall. Robots.txt will not control it. Your bot blocker might stop it at the checkout. Here is how to tell, and what to change."
+pubDate: 2026-12-11
+category: Playbooks
+tags:
+  - Google-Agent
+  - Crawlers
+  - Bot management
+  - CDN
+  - Agentic commerce
+author: Shashank Dubey
+featured: false
+faqs:
+  - q: "What is Google-Agent?"
+    a: "Google-Agent is the user agent Google uses for agents hosted on its infrastructure that navigate the web and perform actions when a user asks them to. Google lists it among its user-triggered fetchers, added it to its crawler documentation on March 20, 2026, and published a guide on November 17, 2026 explaining how site owners can allow it through CDNs, firewalls and bot-detection services."
+  - q: "Does Google-Agent obey robots.txt?"
+    a: "Generally, no. Google lists Google-Agent among its user-triggered fetchers, and its documentation says that because the fetch was requested by a user, these fetchers generally ignore robots.txt rules. If you want to limit Google-Agent, robots.txt is not the tool. Access is decided by your CDN, firewall or bot-detection rules instead."
+  - q: "How do I verify that a request really comes from Google-Agent?"
+    a: "Google's guide gives three checks. The User-Agent header contains Google-Agent. The IP address is in Google's user-triggered-agents.json list. If the request is signed, the Signature and Signature-Input headers verify for Signature-Agent g=\"https://agent.bot.goog\" under the Web Bot Auth protocol, which Google calls an experiment. Google says to skip bot challenges for verified requests."
+  - q: "Which Google products use Google-Agent?"
+    a: "Google has not said. Its documentation describes Google-Agent as used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request, and does not name Search, AI Mode, Gemini or any other product. Treat any claim that a specific product uses it as unconfirmed until Google documents it."
+  - q: "Can blocking bots in Cloudflare or another CDN hurt my Google rankings?"
+    a: "Blocking Googlebot can. In a November 11, 2026 Search Central blog post, Google said that when a CDN or firewall challenges its crawlers with a CAPTCHA, the crawlers fail, and if that is left in place they back off and pages begin to drop out of Search. Google's advice is to allow verified bots in your CDN and firewall settings rather than block all automated traffic."
+  - q: "What is the pageburst user agent?"
+    a: "Pageburst is a Google special-case crawler documented on November 23, 2026. Google says it renders web pages for Google Ads quality, landing-page safety and page understanding, ignores robots.txt rules and is unaffected by crawling preferences. Its user agent string does not contain Googlebot, so an allow rule that only matches the word Googlebot will not cover it."
+---
+
+Google-Agent is the name Google uses for agents running on Google's own infrastructure that browse websites and take actions when a user asks them to. Google published a guide on November 17, 2026 telling site owners to explicitly allow it in their CDN, firewall or bot-detection service, because those tools may block it. Robots.txt will not control it.
+
+Everything here comes from Google's crawling documentation, read live on December 5, 2026: the [Allow Google-Agent traffic guide](https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent), the [user-triggered fetchers list](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers), the [special-case crawlers list](https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers), the [crawling changelog](https://developers.google.com/crawling/docs/changelog) and a [November 11 Search Central blog post on CDNs](https://developers.google.com/search/blog/2026/11/crawling-cdn). The firewall rule mockup below is an illustration, not a screenshot of any provider.
+
+## Key takeaways
+
+- **Google-Agent acts for a user.** Google describes it as "the name used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request."
+- **Robots.txt does not control it.** Google lists it as a user-triggered fetcher, and those "generally ignore robots.txt rules."
+- **Bot blockers are the risk.** Google's November 17, 2026 guide says allowing Google-Agent in your CDN, WAF or bot-detection service "helps prevent legitimate requests from being blocked."
+- **Verify, do not trust the name.** Check the user agent and the IP against Google's `user-triggered-agents.json`, and optionally a Web Bot Auth signature.
+- **Not every Google visitor says Googlebot.** Pageburst, a Google Ads renderer documented on November 23, 2026, also ignores robots.txt.
+- **Google has not said which products use Google-Agent.** Anyone naming one is guessing.
+
+## What is Google-Agent?
+
+Google-Agent is a user agent for Google-hosted agents that visit websites and do things on a person's behalf, such as searching a site, opening product pages or completing a step in a form. Google added it to its crawler documentation on March 20, 2026 and lists it with its user-triggered fetchers, not with Googlebot.
+
+The changelog entry from March 20 reads: "The Google-Agent user agent is rolling out over the next few weeks, and will be used by Google agents hosted on Google infrastructure to navigate the web and perform actions upon user request."
+
+Its requests look like a normal Chrome browser with a tag added. Google documents two strings:
+
+- Mobile: `Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)`
+- Desktop: `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent) Chrome/W.X.Y.Z Safari/537.36`
+
+What Google has not said matters as much. The documentation does not name AI Mode, Gemini or any other product as using Google-Agent. We are not going to guess either. If you want the wider picture of where agents fit in search, our [Google search agents](/blog/google-search-agents/) and [agentic commerce optimization](/blog/what-is-agentic-commerce-optimization/) posts cover it.
+
+## Does Google-Agent obey robots.txt?
+
+Generally, no. Google's user-triggered fetchers page says: "Because the fetch was requested by a user, these fetchers generally ignore robots.txt rules." Google-Agent is on that list, so a Disallow line in robots.txt is not how you control it. Your firewall, CDN and bot rules decide whether it gets in.
+
+That flips some older advice. Plenty of guides, including parts of ours on [LLM crawler optimization](/blog/llm-crawler-optimization/), talk about robots.txt Allow lines for real-time AI agents. For Google's user-triggered agents, robots.txt is the wrong lever. Our [robots.txt for AI crawlers](/blog/robots-txt-for-ai-crawlers/) guide still applies to training and search crawlers, which do read it.
+
+Our take: this is fair. A user-triggered agent is closer to a person using a browser than to a crawler indexing your site. You would not expect robots.txt to stop a customer.
+
+## Why would my bot blocker stop Google-Agent?
+
+Because most bot protection treats all automated traffic the same. Google-Agent arrives from Google's cloud IP ranges, and Google tells you to skip CAPTCHAs and JavaScript challenges for it. "Block AI bots" toggles, data-centre blocks and challenge pages can all stop it, sometimes halfway through a task.
+
+Google's guide names the traps directly in its troubleshooting list. If legitimate requests are still blocked after you add an allow rule, check:
+
+- **Rule priority.** Your allow rule must run before "broad cloud or data center ASN blocks, managed bot rules, or category-level AI agent block policies that could override a verified bot setting."
+- **Interactive challenges.** The rule has to skip "interactive CAPTCHAs and JavaScript challenges in addition to HTTP blocks, including standalone in-page CAPTCHA widgets triggered on search or form submission."
+- **In-journey actions and APIs.** Allowing it on the homepage is not enough. It needs to cover "on-site search, filtering, clicking into detail pages, add-to-cart, booking, and underlying XHR, GraphQL, or api.* endpoints."
+- **Shared-IP rate limits.** Google notes that "concurrent requests from multiple users share the same egress pool," so per-IP limits can trip.
+- **IP range updates.** Keep IP rules in sync with the latest `user-triggered-agents.json`.
+- **Proxy headers.** Load balancers must keep the original IP, the User-Agent and, for signed requests, the signature headers.
+
+Read that third bullet again if you run a shop or take bookings. The homepage may load fine while the booking form fails, because the CAPTCHA only appears on submit.
+
+How much traffic Google-Agent sends today, nobody has published. We do not know what a blocked agent costs a business. Our read: Google does not write a troubleshooting list this specific unless site owners keep hitting these problems.
+
+## How do I verify Google-Agent and let it through?
+
+Use your CDN or bot service's built-in verified-bot option if it covers Google-Agent. If not, allow requests where the User-Agent contains Google-Agent and the IP is in Google's `user-triggered-agents.json`, optionally checking the Web Bot Auth signature, and skip bot challenges for those requests only.
+
+<img src="/images/posts/what-is-google-agent-inline-1.webp" alt="Illustration of two firewall rule lists side by side. On the left, a verified Google-Agent rule that checks the user agent and Google's IP list sits first and skips challenges, above a data-centre ASN block, a managed block AI bots rule and a CAPTCHA on form submit, so the agent reaches search, cart and booking. On the right, the same allow rule sits last and is never reached. Labeled as illustration." width="1200" height="640" loading="lazy" />
+
+The checks, as Google lists them:
+
+1. **User agent.** "Confirm the User-Agent header contains `Google-Agent`."
+2. **IP address.** "Confirm the IP address as being in [user-triggered-agents.json](https://developers.google.com/static/crawling/ipranges/user-triggered-agents.json)."
+3. **Signature, if present.** Google says it is "experimenting with the Web Bot Auth protocol using the `https://agent.bot.goog` identity." Signed requests carry a `Signature-Agent` header set to `g="https://agent.bot.goog"`, plus `Signature` and `Signature-Input` headers. The public keys are at `https://agent.bot.goog/.well-known/http-message-signatures-directory`.
+4. **Action.** "For verified requests, skip bot challenges."
+
+Step 1 on its own is not enough. Google's user-triggered fetchers page carries a plain caution: "The user agent string can be spoofed." Anyone can put Google-Agent in a header. The IP check is what makes it real.
+
+For a small business on a managed host, here is the practical version.
+
+1. **Ask your host or CDN one question:** "Do you verify and allow Google-Agent, Google's user-triggered agent, or only Googlebot?" Google's guide says some providers "provide ways to verify requests made by the `Google-Agent` user agent," and to refer to your provider for the exact steps.
+2. **Find your bot settings.** Look for "block AI bots", "bot fight", "AI scrapers" or "data centre traffic" toggles in your CDN, security plugin or host panel.
+3. **Test the deep pages, not only the homepage.** Your search results page, a product page, the cart, the booking form. That is where Google says blocks happen.
+4. **Check your logs.** Search for `Google-Agent` in your server or CDN logs. If you see it hitting 403 errors or challenge pages, your rules are stopping it.
+
+## Is Google-Agent the only Google visitor that ignores robots.txt?
+
+No. Google's special-case crawlers can also ignore robots.txt. One example documented on November 23, 2026 is pageburst, which Google says "renders web pages for Google Ads quality, landing-page safety, and page understanding" and "ignores robots.txt rules." Its user agent does not contain the word Googlebot.
+
+On November 23, Google documented a batch of crawlers and fetchers, saying they "are not new; we're documenting existing high-volume clients that are more likely to show up in server logs." Pageburst is the one that matters most if you advertise. Its desktop string is `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; pageburst) Chrome/W.X.Y.Z Safari/537.36`, and Google says it is "unaffected by crawling preferences."
+
+Google does not say what happens to your ads if you block pageburst. We will not guess. The lesson is simpler: an allow rule that matches only the word "Googlebot" leaves a lot of Google out.
+
+| Google visitor | What it does (Google's words) | Obeys robots.txt? | IP list to check |
+| --- | --- | --- | --- |
+| Googlebot (common crawler) | Crawls for Google's products such as Search | Yes, for automatic crawls | `common-crawlers.json` |
+| Google-Agent (user-triggered) | "Navigate the web and perform actions upon user request" | Generally no | `user-triggered-agents.json` |
+| pageburst (special-case) | "Renders web pages for Google Ads quality, landing-page safety, and page understanding" | No | `special-crawlers.json` |
+
+## Can blocking Google's crawlers drop my pages from Search?
+
+Yes, for Googlebot. Google's November 11, 2026 Search Central post says that when a CDN or firewall answers its crawlers with a CAPTCHA, "Google's crawlers fail the test," and if that stays in place "our crawlers will back off, and your pages, shopping listings, and your chicken pictures will begin to drop out of Search."
+
+The chickens are Google's joke, not ours. The warning is real.
+
+The fix Google gives is the same idea as the Google-Agent guide: "If you need to block bots, allow verified bots in your CDN and firewall settings." It adds that most major CDNs and firewalls have "a built-in toggle or managed rule to allow known / verified bots," and that you can identify Google's crawlers through its published IP ranges. Better still, Google says, use robots.txt or rules aimed at specific unwanted bots "rather than blocking all automated clients."
+
+So there are two separate checks to run on any site with bot protection switched on:
+
+1. Is verified Googlebot allowed? If not, your rankings are at risk. This is the urgent one.
+2. Is verified Google-Agent allowed, including on search, cart and booking pages? If not, an agent acting for a real customer may be stopped.
+
+If you also want to keep AI training crawlers out, that is a different decision with different tools. Our [guide to blocking your site from Google AI features](/blog/block-site-from-google-ai-features/) covers what each control does.
+
+## What should a small business do this week?
+
+Open your CDN, host or security plugin and find every bot-blocking setting. Make sure verified Googlebot is allowed everywhere, then ask your provider whether Google-Agent is verified and allowed too, especially past the homepage. Do not try to manage either one with robots.txt.
+
+Then leave it.
+
+You do not need to rebuild anything for Google-Agent. You need to stop your own security from turning away a visitor that Google says is acting for a real person.

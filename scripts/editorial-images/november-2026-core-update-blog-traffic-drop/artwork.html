@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#141416}
+section{margin:20px}
+
+/* ---------- feature thumbnail ---------- */
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#141416;color:#fff;padding:56px 64px}
+.thumb:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#ea5b2a44,transparent 46%),radial-gradient(circle at 6% 100%,#ffcf3f22,transparent 40%)}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px;color:#f2e9dc}.brand b{color:#ea5b2a}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#ffcf3f;color:#141416;font:900 30px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 80px/.95 "Arial Black",Arial,sans-serif;letter-spacing:-4px;margin-top:22px;text-transform:uppercase;text-shadow:7px 7px 0 #000;max-width:620px}
+.thumb h1 span{color:#ea5b2a}
+.sub{position:absolute;left:64px;bottom:58px;font:700 30px Arial,sans-serif;color:#f2e9dc}.sub s{color:#ffcf3f;text-decoration:none}
+.panel{position:absolute;right:56px;top:112px;width:480px;background:#FBF6EE;color:#141416;border-radius:18px;padding:26px 28px 20px;box-shadow:12px 12px 0 #000;transform:rotate(1.5deg)}
+.panel .t{font:700 18px Arial,sans-serif;color:#555;letter-spacing:1px;text-transform:uppercase}
+.row{display:grid;grid-template-columns:150px 1fr 70px;align-items:center;gap:12px;margin-top:16px;font:700 20px Arial,sans-serif}
+.track{height:34px;background:#ece5d9;border-radius:6px;position:relative}
+.track .mid{position:absolute;left:50%;top:-6px;bottom:-6px;width:2px;background:#141416}
+.fill{position:absolute;top:0;bottom:0;border-radius:6px}
+.neg{background:#3d3d48;right:50%}.pos{background:#ea5b2a;left:50%}
+.v{text-align:right;font:900 22px "Arial Black",Arial,sans-serif}
+.v.n{color:#3d3d48}.v.p{color:#ea5b2a}
+.mock{margin-top:16px;font:italic 14px Arial,sans-serif;color:#777}
+
+/* ---------- inline ---------- */
+.inl{width:1200px;height:640px;background:#FBF6EE;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+.inl h2 em{font-style:normal;color:#ea5b2a}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px}
+.stamp{position:absolute;right:52px;top:44px;background:#141416;color:#ffcf3f;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
+.win{background:#fff;border-radius:14px;box-shadow:0 2px 0 #d8cfc2,8px 8px 0 #141416;overflow:hidden}
+.bar{height:44px;background:#3d3d48;color:#fff;display:flex;align-items:center;padding:0 18px;font:700 16px Arial,sans-serif;gap:12px}
+.bar i{width:12px;height:12px;border-radius:50%;background:#ea5b2a;display:inline-block}
+.chip{margin:16px 20px 0;display:inline-block;background:#fdeee7;color:#b4401a;border:2px solid #ea5b2a;border-radius:20px;padding:6px 14px;font:700 16px Arial,sans-serif}
+.dates{margin:10px 20px 0;font:400 15px Arial,sans-serif;color:#777}
+table{width:100%;border-collapse:collapse;margin-top:12px;font:400 18px Arial,sans-serif}
+th{font:700 13px Arial,sans-serif;color:#777;text-transform:uppercase;letter-spacing:.5px;text-align:right;padding:8px 20px;border-bottom:1px solid #eee}
+th:first-child,td:first-child{text-align:left}
+td{padding:12px 20px;border-bottom:1px solid #f1f1f1;text-align:right}
+td.down{color:#3d3d48;font-weight:700}td.up{color:#c2410c;font-weight:700}
+.verdict{margin:14px 20px 18px;font:900 22px "Arial Black",Arial,sans-serif}
+.verdict.d{color:#3d3d48}.verdict.u{color:#ea5b2a}
+.foot{position:absolute;left:52px;bottom:30px;font:400 16px Arial,sans-serif;color:#555}
+</style>
+
+<!-- ===================== FEATURE ===================== -->
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / CORE UPDATE</div>
+  <div class="badge">70 SITES, ONE AGENCY</div>
+  <h1>Blogs <span>lost.</span> Store pages won.</h1>
+  <div class="panel">
+    <div class="t">Clicks by page type, Nov 2026</div>
+    <div class="row"><span>Blog posts</span><div class="track"><div class="mid"></div><div class="fill neg" style="width:26%"></div></div><span class="v n">-13%</span></div>
+    <div class="row"><span>Homepage</span><div class="track"><div class="mid"></div><div class="fill neg" style="width:6%"></div></div><span class="v n">-3%</span></div>
+    <div class="row"><span>Service</span><div class="track"><div class="mid"></div><div class="fill neg" style="width:2%"></div></div><span class="v n">-1%</span></div>
+    <div class="row"><span>Product</span><div class="track"><div class="mid"></div><div class="fill pos" style="width:12%"></div></div><span class="v p">+6%</span></div>
+    <div class="row"><span>Category</span><div class="track"><div class="mid"></div><div class="fill pos" style="width:42%"></div></div><span class="v p">+21%</span></div>
+    <div class="mock">Source: TJ Digital, 70 client sites, early data.</div>
+  </div>
+  <div class="sub">Check your <s>/blog/</s> folder in Search Console</div>
+</section>
+
+<!-- ===================== INLINE 1 ===================== -->
+<section class="inl" id="inline1">
+  <div class="stamp">Illustrative mockup, sample data</div>
+  <h2>Your blog vs <em>everything else</em></h2>
+  <p class="lede">Search Console &gt; Performance &gt; Compare. A made-up neighbourhood bakery.</p>
+  <div class="cols">
+    <div class="win">
+      <div class="bar"><i></i>Performance / Search results</div>
+      <div class="chip">Page: URLs containing /blog/</div>
+      <div class="dates">Nov 25 - Dec 1, 2026 vs Nov 3 - 9, 2026</div>
+      <table>
+        <tr><th>Metric</th><th>Before</th><th>After</th><th>Change</th></tr>
+        <tr><td>Clicks</td><td>412</td><td>318</td><td class="down">-23%</td></tr>
+        <tr><td>Impressions</td><td>21,400</td><td>17,900</td><td class="down">-16%</td></tr>
+        <tr><td>Avg. position</td><td>7.9</td><td>9.4</td><td class="down">worse</td></tr>
+      </table>
+      <div class="verdict d">Blog folder: down</div>
+    </div>
+    <div class="win">
+      <div class="bar"><i></i>Performance / Search results</div>
+      <div class="chip">Page: URLs not containing /blog/</div>
+      <div class="dates">Nov 25 - Dec 1, 2026 vs Nov 3 - 9, 2026</div>
+      <table>
+        <tr><th>Metric</th><th>Before</th><th>After</th><th>Change</th></tr>
+        <tr><td>Clicks</td><td>905</td><td>941</td><td class="up">+4%</td></tr>
+        <tr><td>Impressions</td><td>14,200</td><td>14,650</td><td class="up">+3%</td></tr>
+        <tr><td>Avg. position</td><td>5.1</td><td>5.0</td><td class="up">same</td></tr>
+      </table>
+      <div class="verdict u">Menu, order, location: holding</div>
+    </div>
+  </div>
+  <div class="foot">Sample numbers for illustration only. Add a "Queries not containing" filter for your brand name before you judge.</div>
+</section>
+</html>

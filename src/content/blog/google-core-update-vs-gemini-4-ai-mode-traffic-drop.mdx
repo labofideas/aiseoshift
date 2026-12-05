@@ -3,6 +3,7 @@ title: "Core Update or Gemini 4? What Moved Your Traffic (2026)"
 description: "Google's November 2026 core update and the Gemini 4 Hydrogen switch in AI Mode overlap. How to segment Search Console, read the AI report and avoid a panic rewrite."
 deck: "Two Google changes landed within 48 hours of each other, and Search Console merges their effects into one Web line. Here is a diagnostic method, a symptom table, and what to leave alone until the rollout ends."
 pubDate: 2026-11-18
+updatedDate: 2026-12-05
 category: Research
 tags:
   - Google updates
@@ -16,16 +17,18 @@ faqs:
   - q: "Can I tell whether the core update or Gemini 4 Hydrogen caused my traffic drop?"
     a: "Not with certainty, and not yet. Both changes sit in the same two-day window, and Google's Search Console counts clicks from AI Overviews and AI Mode inside the same Web search type as classic results. You can build a probable answer by segmenting queries, pages and dates, but treat it as a hypothesis until the core update finishes and Google's recommended comparison window has passed."
   - q: "When did the November 2026 core update start and when does it end?"
-    a: "Google's Search Status Dashboard lists the rollout as starting on November 10, 2026 and says it may take up to two weeks. As of November 18, 2026 the dashboard shows no completion notice, so there is no confirmed end date."
+    a: "Google's Search Status Dashboard lists the rollout as starting on November 10, 2026, and Google marked it complete on November 24, 2026. Following Google's full-week guidance, compare November 25 to December 1 with a week before November 10. Google has also pre-announced a December 2026 core update, which had not started as of December 5, 2026."
   - q: "When did Gemini 4 Hydrogen become the default in AI Mode?"
     a: "Reports date it to November 12, 2026. Robby Stein of Google wrote on X that it is the new default model in AI Mode and is used for the hardest questions in AI Overviews, as reported by Search Engine Roundtable and Search Engine Journal. Google's own Search blog post says Hydrogen is available globally in Google Search for all users but does not itself say AI Mode, so the default claim rests on Stein's post."
   - q: "Does Search Console separate AI Mode traffic from regular search traffic?"
-    a: "Not in the main Performance report. Google says clicks and impressions from AI Overviews and AI Mode are included in the Web search type. The separate Generative AI performance reports show impressions only, by page, country, device and date, and Google's page does not say whether AI Overviews and AI Mode are split."
+    a: "Not in the main Performance report. Google says clicks and impressions from AI Overviews and AI Mode are included in the Web search type. The separate Generative AI performance reports showed impressions only when this was written; since December 1, 2026 they also show clicks and CTR, and Google's page does not say whether AI Overviews and AI Mode are split."
   - q: "Should I rewrite my content now if traffic fell this week?"
     a: "No. Google advises against drastic changes for small drops, and the evidence to justify a rewrite does not exist until the rollout is over and the two causes are separated. Fix real technical faults, such as broken tracking, accidental noindex or a failing template, and leave content alone."
   - q: "Is the dip in my Search Console AI report from November 9 to 11 real?"
     a: "Probably not. Google lists a logging error that decreased impressions on the Generative AI performance report in Search for November 9 to 11, 2026, and says it affects data logging only. Do not use those three days as a baseline or as evidence of lost AI visibility."
 ---
+
+*Update, December 5, 2026: The November 2026 core update finished. Google's [Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc) says "The rollout was complete as of November 24, 2026." The comparison window below is no longer provisional: use November 25 to December 1 as the after-week. Search Console's Generative AI reports also gained clicks and CTR on December 1, 2026 ([how to read them](/blog/search-console-ai-clicks-query-groups-impression-share/)). The rest of this post reflects what was known on November 18.*
 
 Your traffic line moved sometime this month. Two Google changes plausibly explain it, and they arrived inside 48 hours of each other.
 
@@ -49,7 +52,7 @@ A plain accounting first. Several claims circulating this week are stronger than
 | --- | --- | --- |
 | Core update began November 10, 2026 | Confirmed. Dashboard lists the incident start at 10:06 a.m. Pacific and the release entry at 10:07 a.m. | [Search Status Dashboard](https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc) |
 | Applies to all languages and regions, up to two weeks | Confirmed | Same dashboard entry |
-| It has finished | Not confirmed. No completion entry on the dashboard when I checked on November 18 | Same dashboard entry |
+| It has finished | Confirmed. "The rollout was complete as of November 24, 2026." (No completion entry yet when I first checked on November 18.) | Same dashboard entry |
 | Third core update of 2026 | Supported. [Search Engine Roundtable](https://www.seroundtable.com/google-november-2026-core-update-42504.html) lists March (March 27 to April 8) and May (May 21 to June 2) as the earlier two | SERoundtable |
 | Gemini 4 Hydrogen rolling out in Google Search from November 12 | Confirmed by Google's [model post](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) and [Search post](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/), both dated November 12 | Google |
 | Hydrogen is the default model in AI Mode | Reported by three outlets, but sourced to Robby Stein's X post, not to Google's blog | See below |
@@ -125,7 +128,7 @@ Use matched weekdays. Nov 10 was a Tuesday, Nov 12 a Thursday. Compare Tuesday t
 
 ### Step 3: Compare the right windows, and know your window is provisional
 
-Google's core update documentation recommends waiting at least a full week after the update completes, then comparing the week after completion with the week before the rollout began. As of November 18, nothing has completed, so what you can do today is a preview.
+Google's core update documentation recommends waiting at least a full week after the update completes, then comparing the week after completion with the week before the rollout began. As of November 18, nothing had completed, so what you could do then was a preview. Google marked the rollout complete on November 24, 2026, so the full comparison is now possible: November 25 to December 1 against your pre-window.
 
 For the pre-window I would use November 2 to 8 rather than November 3 to 9. That avoids the reported November 9 volatility. This is our choice and it deviates slightly from Google's literal wording. State it in your notes.
 
@@ -233,7 +236,7 @@ Not with certainty, and not yet. Both changes sit in the same two-day window, an
 
 ### When did the November 2026 core update start and when does it end?
 
-Google's Search Status Dashboard lists the rollout as starting on November 10, 2026 and says it may take up to two weeks. As of November 18, 2026 the dashboard shows no completion notice, so there is no confirmed end date.
+Google's Search Status Dashboard lists the rollout as starting on November 10, 2026, and Google marked it complete on November 24, 2026. Following Google's full-week guidance, compare November 25 to December 1 with a week before November 10. Google has also pre-announced a December 2026 core update, which had not started as of December 5, 2026.
 
 ### When did Gemini 4 Hydrogen become the default in AI Mode?
 
@@ -241,7 +244,7 @@ Reports date it to November 12, 2026. Robby Stein of Google wrote on X that it i
 
 ### Does Search Console separate AI Mode traffic from regular search traffic?
 
-Not in the main Performance report. Google says clicks and impressions from AI Overviews and AI Mode are included in the Web search type. The separate Generative AI performance reports show impressions only, by page, country, device and date, and Google's page does not say whether AI Overviews and AI Mode are split.
+Not in the main Performance report. Google says clicks and impressions from AI Overviews and AI Mode are included in the Web search type. The separate Generative AI performance reports showed impressions only when this was written; since December 1, 2026 they also show clicks and CTR, and Google's page does not say whether AI Overviews and AI Mode are split.
 
 ### Should I rewrite my content now if traffic fell this week?
 

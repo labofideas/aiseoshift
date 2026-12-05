@@ -1,0 +1,18 @@
+{
+	"what-is-google-agent": {
+		"hero": {
+			"src": "/images/posts/what-is-google-agent-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 56574,
+			"alt": "Thumbnail reading Is your bot blocker stopping Google?, with an illustrated log line showing the Google-Agent user agent, a CAPTCHA box, and a journey where home and product pages load but cart and booking are blocked."
+		},
+		"og": {
+			"src": "/images/posts/what-is-google-agent-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 76150,
+			"alt": "Thumbnail reading Is your bot blocker stopping Google?, with an illustrated log line showing the Google-Agent user agent, a CAPTCHA box, and a journey where home and product pages load but cart and booking are blocked."
+		}
+	}
+}

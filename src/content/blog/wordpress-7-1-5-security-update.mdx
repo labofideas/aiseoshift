@@ -1,0 +1,124 @@
+---
+title: "WordPress 7.1.5 Vulnerabilities: What to Update and Why Now"
+description: "WordPress 7.1.5, released November 18, 2026, fixes 18 vulnerabilities, including an unauthenticated flaw that could lead to remote code execution. What to do."
+deck: "WordPress 7.1.5 patched 18 security holes, one of them reachable without logging in. Google's threat researchers say attackers now use AI to turn patches into working exploits faster. Here is a practical update checklist for a small business site."
+pubDate: 2026-12-07
+category: Playbooks
+tags:
+  - WordPress
+  - WordPress security
+  - WordPress 7.1.5
+  - Website maintenance
+  - Small business SEO
+author: Shashank Dubey
+featured: false
+faqs:
+  - q: "What vulnerabilities does WordPress 7.1.5 fix?"
+    a: "WordPress 7.1.5, released November 18, 2026, lists 20 security items: 18 vulnerabilities and two hardening changes. The most serious is an unauthenticated privilege escalation via Template Part block attributes that could lead to remote code execution. Others include unauthenticated stored XSS in comment shortcodes, an unauthenticated XML-RPC denial of service, and two SQL injections."
+  - q: "Is WordPress 7.1.5 the latest version?"
+    a: "Yes, as of December 5, 2026. WordPress.org's update service listed 7.1.5 as the current release on that date. WordPress 7.2 is scheduled for December 8, 2026, according to the WordPress 7.2 Release Candidate 4 announcement. WordPress.org says 7.2 release candidates contain all applicable 7.1.5 fixes, so moving to 7.2 keeps you covered."
+  - q: "Will WordPress update to 7.1.5 automatically?"
+    a: "Usually, yes. WordPress applies minor core releases, which include security releases, automatically by default on existing installs. WordPress.org's release post says sites that support automatic background updates will start the update on their own. Some hosts or settings switch this off, so check Dashboard > Updates to confirm the version you are actually running."
+  - q: "Is WordPress 7.1.5 being exploited?"
+    a: "We found no public source showing the WordPress 7.1.5 vulnerabilities being exploited in the wild as of December 5, 2026. Google's Threat Intelligence Group reported on November 17, 2026 that attackers use AI to compare code before and after patches and build exploits faster. It did not name WordPress. Treat any unpatched site as exposed."
+  - q: "Can a hacked WordPress site hurt my Google rankings?"
+    a: "It can. Google's spam policies list hacked content, defined as content placed on a site without permission because of security vulnerabilities, among the practices that can lead to lower rankings or removal from results. Attackers often add spam pages or hidden links. Patching quickly is cheaper than cleaning up a hacked site."
+  - q: "Should I turn on auto-updates for WordPress plugins?"
+    a: "For most small business sites, yes, for plugins you trust and that are actively maintained. WordPress lets you enable auto-updates per plugin on the Plugins screen, runs them twice a day by default, and emails you the results. WordPress.org's own documentation suggests having automatic backups in place before you switch them on."
+---
+
+Update to WordPress 7.1.5 now if your site is not on it already. Released on November 18, 2026, it fixes 18 vulnerabilities, and one of them needs no login and "could lead to remote code execution," which means a stranger could take over the site. Google's threat researchers say attackers now use AI to turn security patches into working attacks faster, so the old habit of updating "when I get around to it" is riskier than it was.
+
+This post covers what 7.1.5 fixes, where WordPress stands as of December 5, 2026, why the patch window is shrinking, and a checklist a small business owner can run in about 15 minutes.
+
+## Key takeaways
+
+- **WordPress 7.1.5 is a security release.** WordPress.org's [release post](https://wordpress.org/news/2026/11/wordpress-7-1-5-release/) from November 18, 2026 lists 18 vulnerability fixes and two hardening changes, and says "it is recommended that you update your sites immediately."
+- **The worst bug needs no login.** It is an "unauthenticated privilege escalation via Template Part block attributes that could lead to remote code execution."
+- **7.1.5 is still the latest version.** WordPress.org's update service listed 7.1.5 as current on December 5, 2026. WordPress 7.2 is scheduled for December 8, 2026.
+- **Attackers are getting faster.** Google Threat Intelligence Group said on November 17, 2026 that AI is "shrinking the patch window for organizations."
+- **A hacked site is an SEO problem too.** Google's spam policies treat hacked content as spam, and that can cost you rankings.
+
+## What does WordPress 7.1.5 fix?
+
+WordPress 7.1.5 fixes 18 vulnerabilities in WordPress core, plus two hardening changes. Four of the 18 can be triggered by someone who is not logged in at all, which is the category that should worry a small business most, because an attacker needs nothing but your site's address.
+
+The four unauthenticated issues, quoted from the [release post](https://wordpress.org/news/2026/11/wordpress-7-1-5-release/):
+
+| Issue (WordPress.org wording) | What it means in plain words |
+| --- | --- |
+| "Unauthenticated privilege escalation via Template Part block attributes that could lead to remote code execution" | A visitor could gain powers they should not have, possibly enough to run their own code on your server. |
+| "Unauthenticated stored XSS via shortcode attributes in comments" | A comment could plant a script that runs in other people's browsers. |
+| "Unauthenticated denial of service via batched XML-RPC pingbacks" | Someone could flood the site until it slows down or stops responding. |
+| "Unauthenticated information disclosure exposing private taxonomy terms via the REST API search endpoint" | Private category or tag names could leak. |
+
+The rest need some level of login, from Subscriber up to Administrator. They include two SQL injections, one in `WP_Meta_Query` and one in Customizer changeset previews, and a multisite flaw that let a site Administrator take over a Super Admin account. If you let customers register accounts, the Subscriber-level bugs matter to you too.
+
+Two items in the list were credited as "reported by Anthropic," the AI company. That is a small sign of where vulnerability research is heading: AI is finding bugs on both sides.
+
+## Is WordPress 7.1.5 the latest version?
+
+Yes. When we checked on December 5, 2026, WordPress.org's update API listed 7.1.5 as the current release, and no newer 7.1.x release had shipped. WordPress 7.2 is next, with the [Release Candidate 4 post](https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/) from December 1, 2026 stating: "The scheduled release date for WordPress 7.2 is December 8, 2026."
+
+You do not have to wait for 7.2. Update to 7.1.5 today. The 7.1.5 post says "WordPress 7.2 RC 2 has also been released, containing all applicable fixes," so the security fixes carry forward into 7.2.
+
+If you are reading this after December 8, check [WordPress.org News](https://wordpress.org/news/) for the 7.2 release post before you update.
+
+**On an older version?** WordPress.org says the fixes "were backported to all branches eligible to receive security fixes (currently through 4.7)" and that "the backports are in progress and will ship as they become ready." It also says "only the most recent version of WordPress is actively supported." Our advice: do not rely on backports. Get onto the current version. For context on what changed in the 7.x line, see our [WordPress 7.0 release breakdown](/blog/wordpress-7-ai-release/).
+
+## Why does the patch window matter more now?
+
+Because attackers can now read a security patch and build an attack from it much faster, often with AI doing the slow parts. Google Threat Intelligence Group's [AI threat tracker from November 17, 2026](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold) puts it plainly: "LLMs are transforming how vulnerabilities are discovered and exploited across public and enterprise infrastructure, shrinking the patch window for organizations."
+
+The mechanics are simple. When software ships a security fix, the fix itself shows where the hole was. Compare the code before and after, and you have a map. GTIG describes one attacker framework that "compares code before and after patch announcements, analyzes findings to identify potential vulnerabilities, drafts exploits, and automatically executes them without human intervention." It says that framework targets "popular web application software."
+
+GTIG does not name WordPress. We are not saying WordPress 7.1.5 is under attack. We found no public source on December 5, 2026 showing these specific bugs being exploited.
+
+What GTIG does describe is a case close to home for WordPress owners. Two critical PHP vulnerabilities, patched on October 21, 2026, were, in GTIG's words, "discovered using LLM-enabled analysis," and "in the initial days following the official patch, hundreds of claimed but non-functional POCs, likely generated with the help of LLMs, were published." WordPress.org posted its own [Critical PHP Security Release notice](https://wordpress.org/news/2026/10/critical-php-security-release/) the same day.
+
+The point is timing. Once a patch is public, every day you wait is a day someone with automated tools can work out how to use the hole you have not closed.
+
+## Can a hacked WordPress site hurt your Google rankings?
+
+Yes. Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies#hacked-content) define hacked content as "any content placed on a site without permission, due to vulnerabilities in a site's security," and the same page says "sites that violate our policies may rank lower in results or not appear in results at all."
+
+In practice, a hacked small business site often gets spam pages injected under its domain, hidden links added to real pages, or visitors redirected somewhere else. You may not notice for weeks. Google's policy page says "it's not uncommon for the hacker to use cloaking to make the hack harder for the site owner to detect." Google notices anyway. Search Console can show a security issue, and your rankings can fall while you clean up.
+
+A bakery that spent a year earning local rankings can lose them to a pharmacy spam folder it never knew existed. Patching takes minutes. Cleanup takes days, sometimes a professional, and then a wait for Google to trust the site again.
+
+## How do I update WordPress safely? A 15-minute checklist
+
+Back up first, update core, then check plugins and themes, then confirm auto-updates are on. Here is the order we would follow on a typical small business site.
+
+<img src="/images/posts/wordpress-7-1-5-security-update-inline-1.webp" alt="Illustration of a WordPress Dashboard Updates screen showing the site on WordPress 7.1.5 with automatic updates enabled for maintenance and security releases, and a short list of plugins with auto-updates turned on. Labelled as an illustration, not a real site." width="1200" height="640" loading="lazy" />
+
+1. **Make a backup you can restore.** Use your host's backup tool or a backup plugin. Check where the copy lives. A backup stored only on the same server is not much of a backup.
+2. **Check your current version.** Go to Dashboard > Updates. The screen tells you which version you run and whether a newer one is available. You want 7.1.5, or 7.2 after December 8, 2026.
+3. **Update core.** WordPress.org's instructions: "visit your WordPress Dashboard, click 'Updates,' and then click 'Update Now.'"
+4. **Update plugins and themes.** Core is only part of the code on your site. Plugins and themes ship their own security fixes, so this step matters as much as step 3. Delete plugins and themes you no longer use rather than leaving them inactive.
+5. **Confirm core auto-updates.** WordPress's [automatic updates documentation](https://wordpress.org/documentation/article/configuring-automatic-background-updates/) says existing installations receive minor core updates by default, and minor updates include security releases. Your Updates screen shows what is switched on. If someone turned them off, ask why.
+6. **Turn on plugin auto-updates selectively.** On the Plugins screen, each plugin has an "Enable auto-updates" link. WordPress's [plugin and theme auto-updates guide](https://wordpress.org/documentation/article/plugins-themes-auto-updates/) says these run twice a day by default and email you the results. Enable it for well-maintained plugins. For a payment or booking plugin your business depends on, you may prefer to update by hand after a quick test.
+7. **Check your PHP version.** WordPress.org says you can see it under Tools > Site Health > Info > Server, and that "versions of PHP prior to 8.2 no longer receive security updates from the PHP project." If you are below 8.2, ask your host to move you up.
+8. **Click through your key pages.** Home, contact form, booking or checkout. Two minutes. If something broke, restore the backup and contact the plugin author.
+9. **Look at Search Console's Security issues report.** If Google has flagged anything, it shows there. Our [Search Console guide](/blog/google-search-console-ai-era-guide/) covers where to find it.
+
+## What should I ask my host or developer?
+
+If someone else manages your site, you do not need to do any of the above yourself. You do need to ask four questions and get clear answers.
+
+| Ask this | A good answer sounds like |
+| --- | --- |
+| Which WordPress version is my site on today? | "7.1.5," or "7.2" after December 8, 2026. |
+| Are security updates applied automatically? | "Yes, minor core updates are on, and we watch for failures." |
+| Who updates plugins, and how often? | A named person or tool, and a schedule measured in days, not months. |
+| When was the last backup, and has it ever been restored? | A date this week, and "yes, we test restores." |
+
+If the answer to the first question is a version from 2025, the rest of the conversation can wait. Get it updated today.
+
+Managed WordPress hosts often handle core updates for you, but plugin updates are frequently left to the site owner. Do not assume. If you want a second pair of eyes on a WordPress site's health and SEO together, that is part of our [WordPress SEO services](/wordpress-seo-services/), and our [WordPress SEO plugins comparison](/blog/best-wordpress-seo-plugins/) covers which plugins are worth keeping.
+
+## What we would do this week
+
+Update today. Not on Monday.
+
+Then switch on the auto-updates you trust, set a calendar reminder for the 7.2 release on December 8, 2026, and check that your backups actually restore. Security fixes are free. The window to apply them before someone builds a tool for the hole is getting shorter, and Google's own threat team is the one saying so.

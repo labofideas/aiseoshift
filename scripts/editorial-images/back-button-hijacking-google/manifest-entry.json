@@ -1,0 +1,18 @@
+{
+	"back-button-hijacking-google": {
+		"hero": {
+			"src": "/images/posts/back-button-hijacking-google-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 55120,
+			"alt": "Thumbnail reading Press Back. Did it work? next to a phone mockup where pressing Back opens a Wait, before you go page instead of returning to the previous app. Illustration."
+		},
+		"og": {
+			"src": "/images/posts/back-button-hijacking-google-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 76171,
+			"alt": "Thumbnail reading Press Back. Did it work? next to a phone mockup where pressing Back opens a Wait, before you go page instead of returning to the previous app. Illustration."
+		}
+	}
+}

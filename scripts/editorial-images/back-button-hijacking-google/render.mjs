@@ -1,0 +1,37 @@
+// Rebuild: node scripts/editorial-images/back-button-hijacking-google/render.mjs
+// All images are coded illustrations, not screenshots of a real site.
+// Writes manifest-entry.json next to this file; the coordinator merges it into src/data/image-manifest.json.
+import { chromium } from 'playwright';
+import sharp from 'sharp';
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { existsSync } from 'node:fs';
+
+const slug = 'back-button-hijacking-google';
+const inlines = [1];
+const alt = 'Thumbnail reading Press Back. Did it work? next to a phone mockup where pressing Back opens a Wait, before you go page instead of returning to the previous app. Illustration.';
+
+const out = (name) => fileURLToPath(new URL(`../../../public/images/posts/${name}`, import.meta.url));
+const executablePath = process.env.CHROMIUM_PATH || (existsSync('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome') ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : undefined);
+
+const browser = await chromium.launch({ headless: true, executablePath });
+try {
+  const page = await browser.newPage({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1 });
+  await page.setContent(await readFile(new URL('./artwork.html', import.meta.url), 'utf8'));
+  await page.evaluate(() => document.fonts.ready);
+
+  const png = await page.locator('#feature').screenshot();
+  const info = await sharp(png).webp({ quality: 86 }).toFile(out(`${slug}-feature.webp`));
+  const hero = { src: `/images/posts/${slug}-feature.webp`, width: info.width, height: info.height, bytes: info.size, alt };
+  const og = await sharp(png).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 86, mozjpeg: true }).toFile(out(`${slug}-feature-og.jpg`));
+
+  for (const n of inlines) {
+    const shot = await page.locator(`#inline${n}`).screenshot();
+    const i = await sharp(shot).webp({ quality: 88 }).toFile(out(`${slug}-inline-${n}.webp`));
+    console.log(`inline-${n}`, i.width, i.height, i.size);
+  }
+
+  const entry = { [slug]: { hero, og: { src: `/images/posts/${slug}-feature-og.jpg`, width: og.width, height: og.height, bytes: og.size, alt } } };
+  await writeFile(new URL('./manifest-entry.json', import.meta.url), JSON.stringify(entry, null, '\t') + '\n');
+  console.log(entry);
+} finally { await browser.close(); }

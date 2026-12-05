@@ -1,0 +1,18 @@
+{
+	"november-2026-core-update-blog-traffic-drop": {
+		"hero": {
+			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 47002,
+			"alt": "Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency's 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%."
+		},
+		"og": {
+			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 63334,
+			"alt": "Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency's 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%."
+		}
+	}
+}

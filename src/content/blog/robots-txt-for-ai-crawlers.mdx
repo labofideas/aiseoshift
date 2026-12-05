@@ -3,6 +3,7 @@ title: "Robots.txt for AI Crawlers: Allow, Block, and Optimize for GPTBot, Claud
 description: "How to configure robots.txt for AI crawlers including GPTBot, ClaudeBot, PerplexityBot, and Google-Extended."
 deck: Blocking GPTBot in robots.txt removes you from ChatGPT's citation pool entirely. Many sites do this accidentally with overly broad disallow rules. Here is how to audit and fix your robots.txt for AI visibility.
 pubDate: 2026-06-06
+updatedDate: 2026-12-05
 category: Strategy
 tags:
   - robots.txt
@@ -16,13 +17,15 @@ featured: false
 
 import InlineEditorialImage from '../../components/InlineEditorialImage.astro';
 
+*Update, December 5, 2026: We replaced outdated "Bard" wording and corrected how Google-Extended works, using Google's standalone Google-Extended page (updated November 24, 2026). It is a robots.txt token, not a separate crawler, and it does not affect Google Search.*
+
 A single line in your robots.txt file can remove your site from ChatGPT's citation pool permanently. Not temporarily, permanently, until the model is retrained on a new data snapshot that no longer includes that restriction. If GPTBot crawled your site before you added a block, the content it captured may still appear in training data. But from the moment you added `Disallow: /` under `User-agent: GPTBot`, you stopped accumulating presence in future training snapshots. That is the stakes of robots.txt decisions in 2026, and most site owners made those decisions without understanding what they were doing.
 
 This guide covers the complete technical framework for configuring robots.txt for AI crawlers: which user agents to allow, which to block and when, how to audit what your current file is actually doing, and the common mistakes that have quietly removed thousands of sites from the AI citation ecosystem.
 
 ## Quick answer: which AI crawlers should you allow?
 
-If your goal is maximum AI visibility and you have no legal or competitive reason to restrict content access, allow all major AI crawlers. The five you cannot afford to accidentally block are GPTBot (OpenAI's training and retrieval crawler), ClaudeBot (Anthropic's training crawler), PerplexityBot (Perplexity's real-time retrieval crawler), Google-Extended (Google's AI training and Gemini crawler), and Bingbot (Microsoft's crawler that feeds Copilot). Each of these represents a distinct AI platform where your content either appears in citations or does not, and that status is controlled in large part by what your robots.txt says.
+If your goal is maximum AI visibility and you have no legal or competitive reason to restrict content access, allow all major AI crawlers. The five you cannot afford to accidentally block are GPTBot (OpenAI's training and retrieval crawler), ClaudeBot (Anthropic's training crawler), PerplexityBot (Perplexity's real-time retrieval crawler), Google-Extended (the robots.txt token that controls Gemini training and grounding outside Search), and Bingbot (Microsoft's crawler that feeds Copilot). Each of these represents a distinct AI platform where your content either appears in citations or does not, and that status is controlled in large part by what your robots.txt says.
 
 The default posture for most content publishers should be: allow all AI crawlers, apply selective blocks only where there is a specific, justified reason. The opposite posture, block everything and selectively allow, is defensible for certain content types but costs you AI visibility across every platform simultaneously.
 
@@ -36,7 +39,7 @@ Understanding what each crawler does with your content changes how you think abo
 
 **PerplexityBot** operates differently from the training crawlers. Perplexity is a retrieval-augmented AI search engine, it fetches live web content at query time and synthesizes answers from those sources. Blocking PerplexityBot does not affect a model's parametric knowledge; it affects whether your content can be surfaced as a citation source for live Perplexity queries right now. This means the impact of blocking PerplexityBot is more immediate and more directly visible in citation counts than blocking a training crawler.
 
-**Google-Extended** is Google's crawler for AI training data, distinct from Googlebot (which handles traditional search indexing). Blocking Google-Extended while allowing Googlebot is possible and common among publishers who want traditional search visibility without contributing content to Google's AI training datasets. This is one of the more defensible targeted-block use cases, particularly for news publishers concerned about AI training monetization.
+**Google-Extended** is not a separate crawler. It is a product token you address in robots.txt. Google's [Google-Extended](https://developers.google.com/crawling/docs/google-extended) page, updated November 24, 2026, says it lets publishers manage whether content crawled by Google is used for "training future generations of foundation models that power commercially available Google generative AI products" and for grounding "in those Google products, aside from Search and other Search services." Google also says it "doesn't run a separate 'Google-Extended web crawler'"; Googlebot and other Google crawlers record your Google-Extended setting when they fetch a page. Blocking it "doesn't impact a site's inclusion in Google Search nor is it used as a ranking signal in Google Search." It also doesn't control AI Overviews or AI Mode: for those, Google points to the Search generative AI control in Search Console. Blocking Google-Extended while allowing Googlebot is common among publishers who want Search visibility without their content training or grounding Gemini outside Search. This is one of the more defensible targeted-block use cases, particularly for news publishers concerned about AI training monetization.
 
 **Bingbot** feeds Microsoft's entire search and AI stack, including Bing Search and Microsoft Copilot. Unlike some of the pure-AI crawlers, Bingbot has a longer history as a traditional search crawler, and many robots.txt files have legacy Bingbot rules that predate the Copilot era, sometimes blocking it for reasons that no longer apply.
 
@@ -80,8 +83,8 @@ The relationships between these crawlers, their user-agent strings, and what blo
   <text x="90" y="316" font-family="Georgia, serif" font-size="12" font-weight="700" fill="rgb(184,85,46)" text-anchor="middle">Google-Extended</text>
   <text x="90" y="334" font-family="Georgia, serif" font-size="10" fill="rgb(14,17,22)" text-anchor="middle">Google</text>
   <text x="260" y="325" font-family="Georgia, serif" font-size="11" fill="rgb(14,17,22)" text-anchor="middle">Google-Extended</text>
-  <text x="480" y="316" font-family="Georgia, serif" font-size="10" fill="rgb(14,17,22)" text-anchor="middle">AI training; Gemini model</text>
-  <text x="480" y="332" font-family="Georgia, serif" font-size="10" fill="rgb(14,17,22)" text-anchor="middle">and Bard data collection</text>
+  <text x="480" y="316" font-family="Georgia, serif" font-size="10" fill="rgb(14,17,22)" text-anchor="middle">Gemini training and grounding</text>
+  <text x="480" y="332" font-family="Georgia, serif" font-size="10" fill="rgb(14,17,22)" text-anchor="middle">outside Search (a token, not a bot)</text>
   <text x="700" y="316" font-family="Georgia, serif" font-size="10" fill="rgb(184,85,46)" text-anchor="middle">Gemini and Google AI training;</text>
   <text x="700" y="332" font-family="Georgia, serif" font-size="10" fill="rgb(184,85,46)" text-anchor="middle">does not affect Google Search</text>
   <rect x="24" y="360" width="812" height="60" fill="rgb(250,250,247)" rx="4"/>
@@ -183,7 +186,7 @@ What is almost never legitimate: blocking AI crawlers because you once blocked a
 
 The most important conceptual distinction for robots.txt strategy is between training data crawling and real-time retrieval crawling. Robots.txt affects both, but the consequences of blocking each are different in timing, reversibility, and visibility.
 
-**Training data crawlers** (GPTBot, ClaudeBot, Google-Extended) collect content to incorporate into future model training. The content they collect today will not appear in model knowledge for months, it enters training pipelines that run periodically. Blocking them has no immediate visible effect. You will not notice missing citations next week. But when the next training run happens and your content is not in the dataset, you are absent from the knowledge base of that model for its entire deployment lifecycle, potentially years. The damage is deferred and invisible until it compounds.
+**Training data crawlers** (GPTBot, ClaudeBot, and Google's crawlers under your Google-Extended setting) collect content to incorporate into future model training. The content they collect today will not appear in model knowledge for months, it enters training pipelines that run periodically. Blocking them has no immediate visible effect. You will not notice missing citations next week. But when the next training run happens and your content is not in the dataset, you are absent from the knowledge base of that model for its entire deployment lifecycle, potentially years. The damage is deferred and invisible until it compounds.
 
 **Real-time retrieval crawlers** (PerplexityBot, ChatGPT Browse) access content at query time to construct live answers. Blocking PerplexityBot produces immediate, observable effects: you stop appearing in Perplexity citations within days. This makes real-time retrieval blocks both more immediately damaging in obvious ways and more immediately recoverable, remove the block, and you can be back in citations within a crawl cycle.
 
@@ -193,7 +196,7 @@ Understanding this distinction shapes how you think about XML sitemaps alongside
 
 Configuring robots.txt correctly and confirming it works correctly are two separate tasks. Several tools let you verify what your robots.txt actually permits for each user agent.
 
-**Google Search Console's robots.txt tester** is the most reliable tool for testing how Googlebot and Google-Extended interpret your robots.txt. Navigate to the tool under Settings in Search Console, enter any URL on your site, and switch the user-agent selector to `Google-Extended` to test specifically for AI training crawler access. The tool will show you exactly which rule matched and whether the URL is allowed or blocked.
+**Google Search Console's robots.txt report**, under Settings, shows which robots.txt files Google found for your top hosts, when they were last crawled, and any warnings or errors. It does not test individual URLs or user agents, so check your `Google-Extended` group by reading the file itself, or run it through a robots.txt parser that lets you pick a user agent.
 
 **Manual fetch testing.** For crawlers not covered by Search Console tools, you can simulate the robots.txt evaluation manually. Fetch your robots.txt, identify all rules that apply to the user agent string you are testing, and apply the specificity rules: the most specific matching path wins; `Allow` beats `Disallow` when two rules match at the same specificity level.
 
@@ -225,7 +228,7 @@ No, robots.txt and GPTBot control training data collection, not ChatGPT's real-t
 
 ### Can I block AI training crawlers without affecting traditional search rankings?
 
-Yes, with precision. Google-Extended is separate from Googlebot, blocking Google-Extended prevents your content from being used in Google's AI training while leaving Googlebot's access to your site entirely intact. For OpenAI, GPTBot handles training data and is a separate crawler from any retrieval system. You can block GPTBot without affecting your traditional search rankings in Google or Bing, since those rankings are driven by Googlebot and Bingbot respectively, not GPTBot.
+Yes, with precision. Google-Extended is a separate robots.txt token from Googlebot. Blocking it stops your content being used for Gemini training and for grounding in Google's AI products outside Search, while Google says it doesn't affect your inclusion or ranking in Google Search. For OpenAI, GPTBot handles training data and is a separate crawler from any retrieval system. You can block GPTBot without affecting your traditional search rankings in Google or Bing, since those rankings are driven by Googlebot and Bingbot respectively, not GPTBot.
 
 ### How often do AI crawlers re-crawl pages?
 
@@ -261,7 +264,7 @@ Check your server access logs. If your hosting environment provides raw access l
       "name": "Can I block AI training crawlers without affecting traditional search rankings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Google-Extended is separate from Googlebot, blocking Google-Extended prevents AI training data collection while leaving traditional Google Search indexing intact. GPTBot is separate from Bingbot, so blocking GPTBot does not affect Bing or Microsoft Copilot rankings driven by Bingbot."
+        "text": "Yes. Google-Extended is a separate robots.txt token from Googlebot. Blocking it stops Gemini training and grounding outside Search, and Google says it doesn't affect inclusion or ranking in Google Search. GPTBot is separate from Bingbot, so blocking GPTBot does not affect Bing or Microsoft Copilot rankings driven by Bingbot."
       }
     },
     {

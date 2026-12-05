@@ -1,0 +1,18 @@
+{
+	"ai-visibility-score-what-google-says": {
+		"hero": {
+			"src": "/images/posts/ai-visibility-score-what-google-says-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 49466,
+			"alt": "Thumbnail reading your AI score is not Google's data, with a mockup AI visibility score of 72 stamped estimate next to a Search Console card of AI clicks and impressions stamped real."
+		},
+		"og": {
+			"src": "/images/posts/ai-visibility-score-what-google-says-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 65256,
+			"alt": "Thumbnail reading your AI score is not Google's data, with a mockup AI visibility score of 72 stamped estimate next to a Search Console card of AI clicks and impressions stamped real."
+		}
+	}
+}
