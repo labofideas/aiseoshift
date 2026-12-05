@@ -13,6 +13,8 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
+      // /tools/ and /seo-services/ 301 elsewhere (public/_redirects); keep them out of the sitemap.
+      filter: (page) => !/^\/(tools|seo-services)\/?$/.test(new URL(page).pathname),
       serialize(item) {
         const url = item.url;
         const today = new Date().toISOString().split('T')[0];
