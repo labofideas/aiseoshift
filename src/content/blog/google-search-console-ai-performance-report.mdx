@@ -1,9 +1,9 @@
 ---
 title: "Google Search Console Finally Has an AI Performance Report. Here Is What It Shows and What to Do With It."
 description: "GSC's generative AI performance report is live for every site worldwide. What it actually shows, what's still missing, and a weekly routine to use it."
-deck: "The generative AI report finished rolling out worldwide on August 31. Most coverage stops at what it shows. The useful part is what it hides, and the workflow that gets value out of impression-only data anyway."
+deck: "The generative AI report finished rolling out worldwide on August 31 and added clicks and CTR on December 1. Most coverage stops at what it shows. The useful part is what it still hides, and a weekly workflow that gets value out of it."
 pubDate: 2026-06-06
-updatedDate: 2026-12-01
+updatedDate: 2026-12-05
 category: Research
 tags: ["google-search-console", "ai-overviews", "ai-mode", "seo-tools", "seo-news"]
 author: "Shashank Dubey"
@@ -11,9 +11,9 @@ faqs:
   - q: "Where is the generative AI report in Search Console?"
     a: "Open the Performance section of Search Console. The generative AI data appears as its own view alongside the standard Web search type. It is available on all properties worldwide as of August 31, 2026, with no opt-in required."
   - q: "Does the GSC generative AI report show clicks?"
-    a: "Yes, since December 1, 2026, when Google added clicks and average CTR. As of September 2026 it reported impressions only, broken down by page, country, device, and date. Clicks, CTR, and query data are not included. Clicks from AI features still land blended into your regular performance report totals."
+    a: "Yes. Since December 1, 2026 it shows clicks and average CTR alongside impressions, in both the Search and the Discover versions. From launch until then it showed impressions only. Clicks from AI features are also still counted in your regular Performance report totals."
   - q: "Can I see which queries triggered my AI Overview impressions?"
-    a: "Not directly. The report has no query dimension. The practical workaround is to cross-reference your top AI-impression pages with those pages' query lists in the regular performance report."
+    a: "Not individual queries. Google says AI searches are too unique to show one by one without breaking its privacy rules. Since December 1, 2026, the Insights report has been rolling out a Generative AI features card that groups similar queries, with impressions and an impression share range for groups over 100 impressions. It reaches some properties first."
   - q: "How are impressions counted in the generative AI report?"
     a: "An impression is counted each time a link to your site appears in a generative AI feature. If two of your URLs appear in the same AI answer, the chart total counts one impression for the site, not two. With a URL filter applied, counting switches to per-URL."
   - q: "Can I block my site from AI Overviews without leaving Google Search?"
@@ -29,15 +29,17 @@ For two years, SEOs asked the same question: how much of my visibility is happen
 
 That changed. On June 3, 2026, Google [announced dedicated generative AI performance reports](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) in Search Console, and by August 31 the rollout reached every property worldwide. If you own a site, the report is sitting in your Search Console right now.
 
-This post covers what the report measures, the three things it still refuses to tell you, and a weekly routine for using it anyway.
+This post covers what the report measures, what it was missing at launch and what is still missing, and a weekly routine for using it.
 
 ## What the AI performance report shows
 
 The report covers two surfaces:
 
-**Generative AI performance (Search)**: your impressions inside AI Overviews and AI Mode on Google Search.
+**Generative AI performance (Search)**: your impressions, clicks and CTR inside AI Overviews and AI Mode on Google Search.
 
-**Generative AI performance (Discover)**: your impressions inside AI features in Google Discover.
+**Generative AI performance (Discover)**: your impressions, clicks and CTR inside AI features in Google Discover.
+
+Clicks and CTR arrived on December 1, 2026. Before that, both reports showed impressions only.
 
 Within each, four familiar dimensions:
 
@@ -63,25 +65,25 @@ This matters more than it sounds, because the counting rules differ from the sta
 
 The one-impression-per-site rule changes how you read big numbers. A property with very high AI impression counts likely has multiple pages being sampled across individual answers, and the per-page view understates the property total.
 
-## The three things it hides
+## What it was missing, and what is still missing
 
-At launch the report showed impressions only. Three data points were missing (clicks and CTR were added on December 1, 2026), and each absence changes how you should read the numbers.
+At launch the report showed impressions only. Two of the three gaps below have since been closed or narrowed, and the third is still open.
 
-### 1. No clicks or CTR
+### 1. Clicks and CTR (closed December 1, 2026)
 
-You can see that your page appeared in AI features 5,000 times. You cannot see whether a single person clicked through. Google added click data on December 1, 2026, so this gap is now closed for Search AI features.
+For its first six months you could see that a page appeared in AI features 5,000 times, but not whether anyone clicked. Since December 1, 2026, the Search and Discover reports show clicks and average CTR next to impressions.
 
-This is the report's biggest limitation, because impressions inside an AI answer are not like impressions in classic results. In an AI Overview, your page may be one of several collapsed citations behind the answer. Visibility, with no realistic chance of a visit.
+Read the CTR against your own baseline. Google says that among sites with daily impressions in its Search AI features, 50% see a higher CTR from those features than from Search overall. One catch when you compare: your overall Performance totals include the AI clicks, so you are comparing AI against everything, not AI against classic results alone.
 
-Treat AI impressions as a citation metric, not a traffic metric. We cover the estimation workarounds in [how to estimate AI Mode clicks when GSC won't tell you](/blog/how-to-estimate-ai-mode-clicks/) and the broader measurement stack in [measuring AI visibility](/blog/how-to-measure-ai-visibility/).
+Our [AI clicks walkthrough](/blog/search-console-ai-clicks-query-groups-impression-share/) covers the new cards in detail, and [measuring AI visibility](/blog/how-to-measure-ai-visibility/) covers the wider stack.
 
-### 2. No queries
+### 2. Queries (narrowed, not closed)
 
-The regular performance report tells you which searches triggered your impressions. The generative AI report does not. You know which page appeared in AI features, but not for what question.
+The regular Performance report tells you which searches triggered your impressions. The generative AI report still does not list individual queries. Google says AI searches are too long and unique to show one by one under its privacy rules.
 
-That gap kills the most natural optimization loop: find queries where you are cited, strengthen those pages, find near-miss queries, close the gap. For now, the closest substitute is cross-referencing. Take your top AI-impression pages, pull their query lists from the regular report, and assume overlap. Imprecise, but it is the only move available.
+What you get instead is query groups. The Insights report now has a Generative AI features card that groups similar queries into top, trending up and trending down, with impressions per group. For groups over 100 impressions it also shows impression share: the percentage of AI answers for that group that linked to your site, shown as a range such as 20 to 40%. It is reaching some properties before others.
 
-Google has said it is working with publishers on which additional metrics would be most useful, so the query omission looks like a privacy and engineering problem rather than a permanent decision. Plan for the current report, not the promised one.
+If you do not have the card yet, the old workaround still works. Take your top AI-impression pages, pull their query lists from the regular report, and assume overlap.
 
 ### 3. No clean split between AI surfaces
 
@@ -109,12 +111,12 @@ For most sites, blocking is the wrong call. Pages cited in AI Overviews earn mea
 
 Fifteen minutes, once a week:
 
-1. **Log total AI impressions** for the property. One number, one row in a sheet. You are building the trendline Google will not show you retroactively.
+1. **Log total AI impressions, clicks and CTR** for the property. One row in a sheet. You are building the trendline Google will not show you retroactively.
 2. **Pull top 10 pages by AI impressions.** Flag anything that entered or left the list versus last week.
-3. **Cross-reference each new entrant** against the regular report's queries for that page. Note the likely triggering queries.
+3. **Check the query groups** in Insights, if you have the card. Note any group trending up, and any group core to your business where impression share sits in the bottom range. If you do not have the card yet, cross-reference new entrants against the regular report's queries for that page.
 4. **Check the ratio** of AI impressions to classic impressions. A rising ratio with flat clicks is the signature of [zero-click drift](/blog/zero-click-search-strategy/). That is your early warning to strengthen presence inside the answer, through citations and branding, rather than chasing clicks it can no longer send.
 5. **Feed page-level winners back into your content plan.** Whatever structure your AI-cited pages share, do more of it. In our own classic-search data, the pages that earn clicks are consistently data-first posts with early, direct answers, the same pattern the research on [AI visibility KPIs](/blog/aeo-kpis-metrics-ai-visibility/) keeps pointing to.
 
-Pair this with GA4 referral data for the click side of the story. Our [GA4 for AI SEO tracking guide](/blog/ga4-for-ai-seo-tracking/) covers that setup.
+Pair this with GA4 to see what AI visitors do after the click. Our [GA4 for AI SEO tracking guide](/blog/ga4-for-ai-seo-tracking/) covers that setup.
 
 Next in this series: our own recovery data. [What a Google quality hit actually looks like in Search Console](/blog/what-a-google-quality-hit-looks-like-gsc-data/), charted from this site's export.
