@@ -74,3 +74,13 @@
 /tools   /ai-seo-tools/  301
 /seo-services/  /ai-seo-services/  301
 /seo-services   /ai-seo-services/  301
+
+# 404s found 2026-12-05: removed posts and never-built tool pages
+/blog/best-ai-image-detectors-2026/  /blog/ai-content-detection-tools/  301
+/blog/best-ai-image-detectors-2026   /blog/ai-content-detection-tools/  301
+/blog/best-web-scraping-proxy-tools-2026/  /blog/firecrawl-open-source-web-scraping-ai-agents-seo/  301
+/blog/best-web-scraping-proxy-tools-2026   /blog/firecrawl-open-source-web-scraping-ai-agents-seo/  301
+/ai-seo-tools/otterly-ai/  /blog/otterly-vs-peec-vs-profound-vs-scrunch/  301
+/ai-seo-tools/peec-ai/     /blog/otterly-vs-peec-vs-profound-vs-scrunch/  301
+/ai-seo-tools/scrunch-ai/  /blog/otterly-vs-peec-vs-profound-vs-scrunch/  301
+/ai-seo-tools/profound/    /blog/otterly-vs-peec-vs-profound-vs-scrunch/  301

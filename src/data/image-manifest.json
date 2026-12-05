@@ -2835,16 +2835,16 @@
 			"alt": "Thumbnail reading Generic tips posts are commodity content, comparing a grey 10 Tips for the Perfect Latte card stamped commodity with an orange We Tested 4 Oat Milks card stamped first-hand. Illustration."
 		}
 	},
-	"november-2026-core-update-blog-traffic-drop": {
+	"core-update-blog-traffic-drop": {
 		"hero": {
-			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature.webp",
+			"src": "/images/posts/core-update-blog-traffic-drop-feature.webp",
 			"width": 1280,
 			"height": 720,
 			"bytes": 47002,
 			"alt": "Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency's 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%."
 		},
 		"og": {
-			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature-og.jpg",
+			"src": "/images/posts/core-update-blog-traffic-drop-feature-og.jpg",
 			"width": 1200,
 			"height": 630,
 			"bytes": 63334,
@@ -2867,16 +2867,16 @@
 			"alt": "Thumbnail reading Is your bot blocker stopping Google?, with an illustrated log line showing the Google-Agent user agent, a CAPTCHA box, and a journey where home and product pages load but cart and booking are blocked."
 		}
 	},
-	"wordpress-7-1-5-security-update": {
+	"wordpress-security-update": {
 		"hero": {
-			"src": "/images/posts/wordpress-7-1-5-security-update-feature.webp",
+			"src": "/images/posts/wordpress-security-update-feature.webp",
 			"width": 1280,
 			"height": 720,
 			"bytes": 47230,
 			"alt": "Thumbnail reading WordPress 7.1.5, update now, with a mockup security notice listing 18 vulnerabilities fixed and one unauthenticated flaw that could lead to remote code execution."
 		},
 		"og": {
-			"src": "/images/posts/wordpress-7-1-5-security-update-feature-og.jpg",
+			"src": "/images/posts/wordpress-security-update-feature-og.jpg",
 			"width": 1200,
 			"height": 630,
 			"bytes": 62986,

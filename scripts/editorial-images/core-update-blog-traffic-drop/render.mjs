@@ -1,13 +1,13 @@
-// Rebuild: node scripts/editorial-images/wordpress-7-1-5-security-update/render.mjs
-// Both images are coded illustrations, not screenshots of a real WordPress site.
+// Rebuild: node scripts/editorial-images/core-update-blog-traffic-drop/render.mjs
+// Feature card shows TJ Digital's published page-type figures (70 client sites). The inline image is a coded mockup with sample numbers.
 import { chromium } from 'playwright';
 import sharp from 'sharp';
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { existsSync } from 'node:fs';
 
-const slug = 'wordpress-7-1-5-security-update';
-const alt = 'Thumbnail reading WordPress 7.1.5, update now, with a mockup security notice listing 18 vulnerabilities fixed and one unauthenticated flaw that could lead to remote code execution.';
+const slug = 'core-update-blog-traffic-drop';
+const alt = 'Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency\'s 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%.';
 const inlineCount = 1;
 
 const out = (name) => fileURLToPath(new URL(`../../../public/images/posts/${name}`, import.meta.url));
