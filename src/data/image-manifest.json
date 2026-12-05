@@ -2754,5 +2754,133 @@
 			"bytes": 55729,
 			"alt": "Thumbnail for the 7 best AI Music Video Generators in 2027, listing Solmi AI, freebeat, OpenArt (Director) at the top."
 		}
+	},
+	"ai-visibility-score-what-google-says": {
+		"hero": {
+			"src": "/images/posts/ai-visibility-score-what-google-says-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 49466,
+			"alt": "Thumbnail reading your AI score is not Google's data, with a mockup AI visibility score of 72 stamped estimate next to a Search Console card of AI clicks and impressions stamped real."
+		},
+		"og": {
+			"src": "/images/posts/ai-visibility-score-what-google-says-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 65256,
+			"alt": "Thumbnail reading your AI score is not Google's data, with a mockup AI visibility score of 72 stamped estimate next to a Search Console card of AI clicks and impressions stamped real."
+		}
+	},
+	"back-button-hijacking-google": {
+		"hero": {
+			"src": "/images/posts/back-button-hijacking-google-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 55120,
+			"alt": "Thumbnail reading Press Back. Did it work? next to a phone mockup where pressing Back opens a Wait, before you go page instead of returning to the previous app. Illustration."
+		},
+		"og": {
+			"src": "/images/posts/back-button-hijacking-google-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 76171,
+			"alt": "Thumbnail reading Press Back. Did it work? next to a phone mockup where pressing Back opens a Wait, before you go page instead of returning to the previous app. Illustration."
+		}
+	},
+	"does-ai-traffic-convert-better": {
+		"hero": {
+			"src": "/images/posts/does-ai-traffic-convert-better-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 45852,
+			"alt": "Thumbnail reading AI visitors buy more?, with a Cyber Monday 2026 badge and a card of Adobe figures: AI traffic converted 72 percent better and earned 103 percent more revenue per visit than other traffic."
+		},
+		"og": {
+			"src": "/images/posts/does-ai-traffic-convert-better-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 60831,
+			"alt": "Thumbnail reading AI visitors buy more?, with a Cyber Monday 2026 badge and a card of Adobe figures: AI traffic converted 72 percent better and earned 103 percent more revenue per visit than other traffic."
+		}
+	},
+	"how-to-get-your-business-in-google-ai-search": {
+		"hero": {
+			"src": "/images/posts/how-to-get-your-business-in-google-ai-search-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 56586,
+			"alt": "Thumbnail reading get your business heard in AI search, with an illustrated AI Mode answer about a bakery built from its website, real photos, an Instagram reel, a forum reply and its Business Profile, and paid fake praise crossed out."
+		},
+		"og": {
+			"src": "/images/posts/how-to-get-your-business-in-google-ai-search-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 74768,
+			"alt": "Thumbnail reading get your business heard in AI search, with an illustrated AI Mode answer about a bakery built from its website, real photos, an Instagram reel, a forum reply and its Business Profile, and paid fake praise crossed out."
+		}
+	},
+	"non-commodity-content": {
+		"hero": {
+			"src": "/images/posts/non-commodity-content-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 55862,
+			"alt": "Thumbnail reading Generic tips posts are commodity content, comparing a grey 10 Tips for the Perfect Latte card stamped commodity with an orange We Tested 4 Oat Milks card stamped first-hand. Illustration."
+		},
+		"og": {
+			"src": "/images/posts/non-commodity-content-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 79187,
+			"alt": "Thumbnail reading Generic tips posts are commodity content, comparing a grey 10 Tips for the Perfect Latte card stamped commodity with an orange We Tested 4 Oat Milks card stamped first-hand. Illustration."
+		}
+	},
+	"november-2026-core-update-blog-traffic-drop": {
+		"hero": {
+			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 47002,
+			"alt": "Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency's 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%."
+		},
+		"og": {
+			"src": "/images/posts/november-2026-core-update-blog-traffic-drop-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 63334,
+			"alt": "Thumbnail reading Blogs lost, store pages won, with a bar chart of click changes by page type after the November 2026 core update from one agency's 70 client sites: blog posts -13%, homepage -3%, service -1%, product +6%, category +21%."
+		}
+	},
+	"what-is-google-agent": {
+		"hero": {
+			"src": "/images/posts/what-is-google-agent-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 56574,
+			"alt": "Thumbnail reading Is your bot blocker stopping Google?, with an illustrated log line showing the Google-Agent user agent, a CAPTCHA box, and a journey where home and product pages load but cart and booking are blocked."
+		},
+		"og": {
+			"src": "/images/posts/what-is-google-agent-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 76150,
+			"alt": "Thumbnail reading Is your bot blocker stopping Google?, with an illustrated log line showing the Google-Agent user agent, a CAPTCHA box, and a journey where home and product pages load but cart and booking are blocked."
+		}
+	},
+	"wordpress-7-1-5-security-update": {
+		"hero": {
+			"src": "/images/posts/wordpress-7-1-5-security-update-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 47230,
+			"alt": "Thumbnail reading WordPress 7.1.5, update now, with a mockup security notice listing 18 vulnerabilities fixed and one unauthenticated flaw that could lead to remote code execution."
+		},
+		"og": {
+			"src": "/images/posts/wordpress-7-1-5-security-update-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 62986,
+			"alt": "Thumbnail reading WordPress 7.1.5, update now, with a mockup security notice listing 18 vulnerabilities fixed and one unauthenticated flaw that could lead to remote code execution."
+		}
 	}
 }

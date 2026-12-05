@@ -1,0 +1,144 @@
+---
+title: "Google Back Button Hijacking Policy: A 2-Minute Site Test"
+description: "Google has enforced its back button hijacking spam policy since June 15, 2026, and a November 23 FAQ says social and Discover visits count. Test your site."
+deck: "If a visitor presses Back on your site and lands on an ad, a 'before you go' page or your own homepage, Google calls that spam. Here is what the policy says, what the new FAQ added, and a two-minute check any small business can run from a phone."
+pubDate: 2026-12-12
+category: Playbooks
+tags:
+  - Google spam policies
+  - Back button hijacking
+  - Technical SEO
+  - Small business SEO
+  - WordPress
+author: Shashank Dubey
+featured: false
+faqs:
+  - q: "What is back button hijacking?"
+    a: "Google's spam policies define it as a site interfering with browser navigation by manipulating the browser history or other functions, so visitors cannot use the Back button to immediately return to the page they came from. Typical symptoms are being sent to a page you never visited, an ad, a list of recommendations, or the same page again after pressing Back."
+  - q: "Can Google penalize a site for back button hijacking?"
+    a: "Yes. Google's April 13, 2026 announcement says pages engaging in back button hijacking may be subject to manual spam actions or automated demotions, which can affect performance in Google Search. Enforcement started on June 15, 2026. A manual action appears in the Manual actions report in Search Console. An automated demotion comes with no message."
+  - q: "Does the policy apply to visitors from Instagram, Facebook or Discover?"
+    a: "Google's FAQ, added November 23, 2026, says Discover is part of Google Search and the spam policies apply there too. For social media and other non-Search channels, Google's answer is: if back button hijacking happens when a user is browsing within a browser, then the policy applies. It does not cover apps or 'open in app' behavior."
+  - q: "Do I have to remove my ad network to comply?"
+    a: "No. Google's FAQ says site owners can continue to work with advertising platforms and import code they host, and that Google only takes action on pages that exhibit back button hijacking behavior. If an ad tag or library is the cause, Google asks you to remove or disable that specific code, import or configuration, not the whole ad relationship."
+  - q: "How do I fix a back button hijacking manual action?"
+    a: "Google's manual actions help page says to disable or remove any code or imports responsible, then click Request review in the Manual actions report once you are sure the site no longer violates the policy. Google says it will message you in Search Console after the review and revoke the action if the problem is fixed."
+---
+
+Back button hijacking is when your site stops a visitor from pressing Back and returning to where they came from. Google has treated it as spam since June 15, 2026, and can demote the pages that do it. A new FAQ added on November 23, 2026 says the policy also applies to visitors who arrive from social media or Discover, as long as they are browsing in a browser.
+
+Most small business owners have never written a line of code that touches browser history. That does not mean their site is clean. The usual cause is something you installed and forgot about.
+
+## Key takeaways
+
+- **It is an explicit spam policy.** Google added back button hijacking to the "malicious practices" section of its spam policies on April 13, 2026 and started enforcing on June 15, 2026.
+- **The penalty can be manual or automatic.** Google says pages doing it "may be subject to manual spam actions or automated demotions."
+- **Social visits count.** Since November 23, 2026, Google's FAQ says the policy applies whenever the hijacking happens "within a browser", including after a click from social media. Discover is covered too.
+- **Ad networks are not banned.** Google says you can keep working with ad platforms. It acts on pages that show the behavior, not on the code you import.
+- **Apps are out of scope.** "Open in app" behavior and navigation inside apps are not covered by this policy.
+- **You can test it in two minutes.** Open your site from Google and from a social link, on a phone and a laptop, and press Back once. You should land where you started.
+
+## What does Google's back button hijacking policy say?
+
+Google's policy says a site must not manipulate browser history or other browser functions to stop people using Back to return to the previous page. Pages that do it may get a manual spam action or an automated demotion, and Google has enforced this since June 15, 2026.
+
+The definition lives in the [malicious practices section of Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies#malicious-practices), last updated November 23, 2026:
+
+> "Back button hijacking is when a site interferes with user browser navigation by manipulating the browser history or other functionalities, preventing them from using their back button to immediately get back to the page they came from."
+
+The [original announcement on the Search Central blog](https://developers.google.com/search/blog/2026/04/back-button-hijacking), posted by Chris Nelson of the Search Quality team on April 13, 2026, describes what users see instead: they "might be sent to pages they never visited before, be presented with unsolicited recommendations or ads, or are otherwise just prevented from normally browsing the web."
+
+The same post set the enforcement date and the consequence:
+
+> "Pages that are engaging in back button hijacking may be subject to manual spam actions or automated demotions, which can impact the site's performance in Google Search results."
+
+Google also said the idea itself is not new. In its words, inserting deceptive or manipulative pages into a user's browser history "has always been against our Google Search Essentials." April 2026 made it an explicit, named violation.
+
+## What changed in the November 2026 FAQ?
+
+On November 23, 2026, Google added a five-question FAQ to the policy. It confirms the policy covers Discover and visits from social media in a browser, says ad platform code is still allowed, says users can report offending sites, and puts app navigation out of scope.
+
+The [Search Central documentation changelog](https://developers.google.com/search/updates) gives the reason: "To answer common questions we've received about the back button hijacking policy." Here are Google's answers, quoted from the [back button hijacking FAQ](https://developers.google.com/search/docs/essentials/spam-policies#back-button-hijacking-faq):
+
+| Question (paraphrased) | Google's answer (verbatim) |
+| --- | --- |
+| Are you stopping sites from importing ad platform code? | "No, site owners can continue to work with advertising platforms and import code that they host. We only take action on pages that exhibit back button hijacking behavior." |
+| Can users report sites that do it? | "Yes, users can report potential spammy behavior through the spam submission report." |
+| Does it apply to Google Discover? | "Yes, Discover is a part of Google Search and our spam policies apply to Discover as well." |
+| Does it apply to visitors from social media or other non-Search channels? | "If back button hijacking happens when a user is browsing within a browser, then the policy applies." |
+| Does it apply when a site opens an external app? | "No, app navigation and "open in app" behaviors are outside the scope of the back button hijacking policy." |
+
+The social media answer is the one that matters for small businesses. A cafe or salon often gets more visits from an Instagram bio link than from Google. Before this FAQ, you could argue that a trick which only fired for social visitors was none of Google's business. Google has now said it is.
+
+Two honest gaps. Google does not explain how it detects hijacking that only happens on social visits. And it does not say whether an in-app browser, the one Instagram or Facebook opens when you tap a link, counts as "browsing within a browser." That is why the test below checks both.
+
+## How do I test my site for back button hijacking?
+
+Open your site the way real visitors do, from a Google result and from a social link, on a phone and a computer. Wait a few seconds, scroll a little, then press Back once. If you do not land on the exact page you came from, something on your site is interfering.
+
+<img src="/images/posts/back-button-hijacking-google-inline-1.webp" alt="Illustration of two phones side by side. On the left, a visitor taps a bakery link in an Instagram-style feed, presses Back once and returns to the feed, marked pass. On the right, pressing Back opens a 'Wait, before you go' offer page instead, marked fail. Labelled illustration." width="1200" height="720" loading="lazy" />
+
+Do the setup step, then four checks. Each check takes about 30 seconds.
+
+1. **Log out first, or use a private window.** Many WordPress ad and popup plugins hide themselves from logged-in admins. If you test while logged in, you may see a clean site that your visitors never get.
+2. **Phone, from Google.** Search your business name on your phone. Tap your result. Wait five to ten seconds and scroll down a screen or two, since some scripts only fire after a delay or on scroll. Press Back once. You should be on the Google results page.
+3. **Phone, from Instagram (or Facebook).** Tap the link in your bio or in a story. It opens in the app's own browser. Repeat the wait, scroll and single Back. You should be back in the app. Then use the menu to open the same page in Safari or Chrome and repeat once more.
+4. **Desktop, from Google.** Same routine in Chrome. Before pressing Back, right-click the Back arrow, or click and hold it. Chrome shows the history list for that tab. You should see the Google results page directly below your page, not two copies of your page or pages you never opened.
+5. **Desktop, from a social link.** Open your site from your own Facebook page or LinkedIn post in a new tab, and repeat.
+
+Here is how to read what you see.
+
+| What happens after one Back press | What it means |
+| --- | --- |
+| You land on Google, Instagram or the post you came from | Pass |
+| You see your own page again, or need two or three presses to leave | Something added extra entries to the history. Investigate. |
+| You land on an ad, a "before you go" offer or a "recommended for you" page | Classic hijacking. Fix it now. |
+| You land on your homepage or another page of your site you never opened | Hijacking. Common with "read next" and redirect scripts. |
+| Back works in Safari but not inside Instagram's browser | Still worth fixing. Google has not said in-app browsers are exempt. |
+
+If you have a developer, one extra check is quick. Open the page in a fresh tab from a link, do not click anything, and type `history.length` in the browser console. In a brand new tab it should be 1. A higher number before you have touched anything means a script pushed entries into the history on load. Then search the loaded scripts in DevTools (Ctrl+Shift+F or Cmd+Option+F in the Sources panel) for `pushState` and `popstate` to find which one.
+
+One caution for the developer. `pushState` itself is not the problem. Single-page sites, product filters and image galleries use it to update the address bar when someone clicks. The policy is about Back not taking the visitor "immediately" to where they came from. A script that adds history entries before the visitor has done anything is the pattern to look for.
+
+## What usually causes back button hijacking on a small business site?
+
+Usually it is code you added for another reason: an ad tag or library, an exit-intent popup, a "recommended content" widget, a push notification or redirect script, or a plugin or theme feature. Google itself names libraries and advertising platforms as common sources.
+
+Google's April post is direct about this: "some instances of back button hijacking may originate from the site's included libraries or advertising platform." It asks site owners to "thoroughly review their technical implementation and remove or disable any code, imports or any configurations that are responsible."
+
+The rest of this list is our own experience of where to look, not a Google list.
+
+- **Ad and monetization scripts.** Some ad tags add an "interstitial on back" or "back button offer" feature. It is often a toggle in the ad platform dashboard, not in your site's code.
+- **Exit-intent popups.** Popup plugins that try to catch a leaving visitor sometimes go further than showing a box, and trap the first Back press to show the offer.
+- **"Read next" and recommendation widgets.** Some content recommendation tools send Back to a page of suggested articles instead of the previous site.
+- **Push notification and redirect scripts.** Tools that ask visitors to allow notifications, or that redirect mobile visitors to a different page, can rewrite history along the way.
+- **Plugins and themes.** On WordPress, look at anything that promises "reduce bounce rate", "keep visitors on site" or "exit offers." Bundled theme features count too.
+- **A hacked site.** If you never installed anything like the above and Back still misbehaves, injected scripts are a real possibility. Check for unknown plugins, unknown admin users and code you do not recognise in your theme files.
+
+The fastest way to find the culprit on WordPress is boring and reliable. On a staging copy, or during a quiet hour, deactivate popup, ad and "engagement" plugins one at a time and rerun the 30-second test after each.
+
+If the ad platform is the cause, you do not have to leave it. Google's FAQ says so plainly. Turn off the specific feature, or ask the platform's support which setting controls back button behavior.
+
+## What should I do if Google has already acted on my site?
+
+Check the Manual actions report in Search Console. If there is a back button hijacking action, remove the code responsible, then click Request review. If there is no manual action but traffic dropped, fix the behavior anyway, because automated demotions arrive without any message.
+
+Google's [manual actions help page](https://support.google.com/webmasters/answer/9044175#back-button-hijacking) spells out the manual route:
+
+1. **Read the message.** The Search Console notice says "a portion of your site may exhibit back button hijacking behavior." Google says the action affects the pages with violating content, and that repeated violations "may lead to further manual actions and affect your site's overall ranking."
+2. **Remove the cause.** Google's instruction is to "Disable or remove any code or imports that are responsible for back button hijacking."
+3. **Retest everything.** Run all four checks above on the pages named in the message and on your main templates.
+4. **Request review.** Click Request review in the Manual actions report once you are sure the site is clean. Explain what you removed. A short, specific note ("removed the exit-offer feature in our ad plugin on December 10") reads better than a general apology.
+5. **Wait for the reply.** Google says it will message you in Search Console after review and revoke the action if the problem is fixed. More on the process in Google's [reconsideration request help page](https://support.google.com/webmasters/answer/35843).
+
+For an automated demotion there is no form to fill in and no notice to read. Our take: if your traffic fell and the Back test fails, do not wait to find out which cause it was. Fix the Back behavior first. It is cheap, it helps visitors, and it removes one suspect. A broad ranking change like the [November 2026 core update](/blog/google-november-2026-core-update/) can overlap with spam enforcement, so do not assume one explains everything.
+
+## Why Google cares, and why you should too
+
+Google's stated reason is user trust. Its April post says people "report feeling manipulated and eventually less willing to visit unfamiliar sites."
+
+That is the business reason too. A person who taps your bakery link from Instagram and cannot get back to the feed does not think "clever retention tactic." They think "spammy site," close the tab, and remember your name for the wrong reason. Any extra pageview a trapped Back press earns is a bad one.
+
+This policy sits in the same family as Google's other rules against tricks that work on people rather than on content, like the [spam rules for AI answer manipulation](/blog/google-spam-policy-ai-manipulation/) Google added in 2026. If you are already cleaning up your [local SEO checklist](/blog/local-seo-checklist-2026/) or your [social media routine](/blog/social-media-marketing-for-small-business/), add the Back test to it. Rerun it every time you install a plugin, change ad settings or switch themes.
+
+Press Back on your own site today. It should just work.

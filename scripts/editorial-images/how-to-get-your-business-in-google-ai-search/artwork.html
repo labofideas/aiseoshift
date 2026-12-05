@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#141416}
+section{margin:20px}
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#0d0d10;color:#fff;padding:56px 64px}
+.thumb:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#ea5b2a44,transparent 46%),radial-gradient(circle at 6% 100%,#ffcf3f22,transparent 40%)}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px;color:#f2e9dc}.brand b{color:#ea5b2a}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#ffcf3f;color:#0d0d10;font:900 28px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 80px/.97 "Arial Black",Arial,sans-serif;letter-spacing:-4px;margin-top:22px;text-transform:uppercase;text-shadow:7px 7px 0 #000;max-width:620px}
+.thumb h1 span{color:#ea5b2a}
+.sub{position:absolute;left:64px;bottom:58px;font:700 29px Arial,sans-serif;color:#f2e9dc}.sub s{color:#ffcf3f;text-decoration:none}
+.panel{position:absolute;right:56px;top:110px;width:480px;background:#f7f3ec;color:#141416;border-radius:18px;padding:22px 24px;box-shadow:12px 12px 0 #000;transform:rotate(1.5deg)}
+.panel .t{font:700 16px Arial,sans-serif;color:#555;letter-spacing:1px;text-transform:uppercase}
+.ans{margin-top:10px;background:#fff;border-radius:12px;padding:14px 16px;font:400 18px/1.35 Arial,sans-serif;border-left:6px solid #ea5b2a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{font:700 17px Arial,sans-serif;padding:8px 12px;border-radius:999px;background:#3d3d48;color:#fff}
+.chip.o{background:#ea5b2a}.chip.y{background:#ffcf3f;color:#0d0d10}
+.chip.x{background:#fff;color:#b42318;border:3px solid #b42318;text-decoration:line-through}
+.mock{margin-top:12px;font:italic 13px Arial,sans-serif;color:#777}
+/* inline */
+.inl{width:1200px;height:700px;background:#f2e9dc;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+.inl h2 em{font-style:normal;color:#ea5b2a}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px}
+.stamp{position:absolute;left:52px;bottom:22px;background:#0d0d10;color:#ffcf3f;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.stage{position:relative;margin-top:24px;height:470px}
+.center{position:absolute;left:330px;top:120px;width:440px;background:#fff;border-radius:16px;box-shadow:8px 8px 0 #0d0d10;overflow:hidden}
+.center .bar{height:42px;background:#3d3d48;color:#fff;display:flex;align-items:center;padding:0 16px;font:700 16px Arial,sans-serif;gap:10px}
+.center .bar i{width:12px;height:12px;border-radius:50%;background:#ea5b2a;display:inline-block}
+.center .q{padding:14px 18px 4px;font:700 18px Arial,sans-serif}
+.center .a{padding:4px 18px 16px;font:400 16px/1.4 Arial,sans-serif;color:#44444d}
+.center .links{display:flex;gap:6px;padding:0 18px 16px;flex-wrap:wrap}
+.center .links span{font:700 13px Arial,sans-serif;background:#f2e9dc;border-radius:6px;padding:5px 8px}
+.src{position:absolute;width:260px;border-radius:14px;padding:14px 16px;box-shadow:6px 6px 0 #0d0d10;font:400 15px/1.35 Arial,sans-serif}
+.src b{display:block;font:900 18px "Arial Black",Arial,sans-serif;margin-bottom:4px}
+.s1{left:0;top:0;background:#fff}
+.s2{left:0;top:170px;background:#ea5b2a;color:#fff}
+.s3{left:0;top:340px;background:#3d3d48;color:#fff}
+.s4{right:0;top:0;background:#ffcf3f}
+.s5{right:0;top:170px;background:#fff}
+.s6{right:0;top:340px;background:#fff;border:3px dashed #b42318;color:#b42318;box-shadow:none}
+.s6 b{text-decoration:line-through}
+svg.lines{position:absolute;inset:0}
+</style>
+
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / GOOGLE AI SEARCH</div>
+  <div class="badge">GOOGLE'S DEC 1 ADVICE</div>
+  <h1>Get your business <span>heard</span> in AI search</h1>
+  <div class="panel">
+    <div class="t">AI Mode answer, built from</div>
+    <div class="ans">"Try the bakery on Mill Street. Their sourdough uses a 48-hour ferment..."</div>
+    <div class="chips">
+      <div class="chip o">Your website</div>
+      <div class="chip y">Real photos</div>
+      <div class="chip">Instagram reel</div>
+      <div class="chip">Local forum reply</div>
+      <div class="chip o">Business Profile</div>
+      <div class="chip x">Paid fake praise</div>
+    </div>
+    <div class="mock">Illustration. Hypothetical bakery.</div>
+  </div>
+  <div class="sub">Photos, video, platforms and <s>honest conversations</s></div>
+</section>
+
+<section class="inl" id="inline1">
+  <div class="stamp">Illustration, hypothetical bakery</div>
+  <h2>An AI answer is a <em>conversation</em>, not one page</h2>
+  <p class="lede">Google's December 1, 2026 post: AI responses show what people say across web pages, discussions, video and social content.</p>
+  <div class="stage">
+    <svg class="lines" viewBox="0 0 1096 470" width="1096" height="470"><g stroke="#0d0d10" stroke-width="3" stroke-dasharray="6 6" fill="none">
+      <path d="M260 45 C300 45 300 180 330 190"/><path d="M260 215 L330 235"/><path d="M260 385 C300 385 300 290 330 280"/>
+      <path d="M836 45 C800 45 800 180 770 190"/><path d="M836 215 L770 235"/></g>
+      <path d="M836 385 C800 385 800 300 770 290" stroke="#b42318" stroke-width="3" fill="none"/>
+      <g stroke="#b42318" stroke-width="5"><line x1="788" y1="322" x2="812" y2="346"/><line x1="812" y1="322" x2="788" y2="346"/></g>
+    </svg>
+    <div class="src s1"><b>Website</b>How we make our sourdough, with real times and temperatures</div>
+    <div class="src s2"><b>Real photos</b>The actual loaf, crumb shot, alt text that says what it is</div>
+    <div class="src s3"><b>Instagram reel</b>The 6 a.m. bake, linked in Search Console as a platform property</div>
+    <div class="src s4"><b>Business Profile</b>Hours, address, menu, replies to reviews</div>
+    <div class="src s5"><b>Forum reply</b>The owner answering "where's good bread?" under their own name</div>
+    <div class="src s6"><b>Paid praise</b>Undisclosed "reviews" from hired accounts. Google: not authentic</div>
+    <div class="center">
+      <div class="bar"><i></i>AI Mode</div>
+      <div class="q">Where can I get real sourdough near Mill Street?</div>
+      <div class="a">A local bakery on Mill Street bakes sourdough with a long ferment each morning. Customers mention the crust, and its reel shows the 6 a.m. bake...</div>
+      <div class="links"><span>millstreetbakery.example</span><span>Instagram</span><span>Local forum</span></div>
+    </div>
+  </div>
+</section>
+</html>

@@ -4,11 +4,14 @@ description: "Schema markup gives search engines and AI explicit, machine-readab
 deck: "Structured data translates your content into a language that search engines and AI systems understand natively. Schema markup is the bridge between human-readable pages and machine-readable knowledge."
 chapter: 6
 pubDate: 2026-05-23
+updatedDate: 2026-12-05
 ---
 
 Every page on your website contains information that is obvious to human readers but ambiguous to machines. A human reads a recipe page and instantly understands the cook time, ingredients, and serving size. A search engine or AI system reads the same page and sees paragraphs of text that it must interpret. Schema markup eliminates that interpretation gap by providing explicit, structured data about what your content represents, who created it, and how its parts relate to each other.
 
-In 2026, structured data has moved from an SEO bonus to a core requirement. Google uses schema markup to generate rich results, knowledge panels, and AI Overview citations. AI systems use structured data to verify facts, understand entity relationships, and determine which sources to trust. Sites without schema markup can still rank and get cited, but they are competing with one hand tied behind their back.
+*Update, December 5, 2026: Google's [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) (last updated December 2, 2026) says structured data "isn't required for generative AI search, and there's no special schema.org markup you need to add." We corrected this chapter's AI claims and the FAQ and HowTo sections to match.*
+
+Google uses schema markup to generate rich results and to understand the facts on a page. It is not a requirement for AI Overviews or AI Mode. Google recommends keeping it "as part of your overall SEO strategy, as it helps with being eligible for rich results on Google Search." Sites without schema can rank and appear in AI answers. Sites with accurate schema make their facts easier for Google to store correctly.
 
 ## What Structured Data Is and Why It Matters
 
@@ -22,15 +25,15 @@ Schema markup removes this ambiguity. It says explicitly: this is a Product, its
 
 ### Benefits for Traditional Search
 
-Google uses structured data to generate rich results, the enhanced search listings that include star ratings, prices, images, FAQ accordions, recipe cards, event dates, and other visual elements. Rich results consistently achieve higher click-through rates than standard blue links. A product listing with star ratings, price, and availability stands out visually and provides information that helps searchers decide whether to click.
+Google uses structured data to generate rich results, the enhanced search listings that include star ratings, prices, images, recipe cards, event dates, and other visual elements. Rich results consistently achieve higher click-through rates than standard blue links. A product listing with star ratings, price, and availability stands out visually and provides information that helps searchers decide whether to click.
 
 Not all schema types trigger rich results. Google's [Structured Data Search Gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) shows the [specific subset of Schema.org types](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data) eligible for rich results, and each type has required and optional properties. Meeting the required properties gets you eligible for the rich result; adding optional properties can improve the quality and comprehensiveness of what appears.
 
 ### Benefits for AI Systems
 
-This is where structured data becomes strategically essential in 2026. AI systems use structured data to understand content with high confidence. When an LLM retrieves your page and finds JSON-LD markup declaring the author, publication date, topic, and key facts, it can process that information as verified metadata rather than extracted text.
+Keep expectations modest here. Google says no special markup is needed for its AI features, and at Search Central Live Zurich on December 4, 2026, a Google slide (known from attendee photos) said "schema feeds Google cleaning and indexing pipelines." In other words, markup helps Google index precise facts, and AI answers draw on that index. Google has not documented AI Mode reading your JSON-LD live at answer time. Other AI engines have not published how, or whether, they use it.
 
-Structured data helps AI systems in several specific ways. It identifies the content type, so the AI knows whether it is reading a news article, a product review, a how-to guide, or a FAQ page. It establishes authorship and publication context. It provides explicit entity relationships that help the AI connect your content to its knowledge graph. And it offers structured facts (prices, ratings, dates, specifications) that the AI can cite with confidence.
+Where structured data does help machines, it helps in a few specific ways. It identifies the content type, so the AI knows whether it is reading a news article, a product review, a how-to guide, or a FAQ page. It establishes authorship and publication context. It provides explicit entity relationships that help the AI connect your content to its knowledge graph. And it offers structured facts (prices, ratings, dates, specifications) that match what the page says.
 
 For a detailed exploration of how schema markup specifically enhances AI visibility, see our guide on [schema markup for AI visibility](/blog/schema-markup-for-ai-visibility/).
 
@@ -84,7 +87,7 @@ Place JSON-LD script blocks in the `<head>` section of your page. While Google c
 
 ## Key Schema Markup Types for SEO
 
-Not every Schema.org type matters equally for SEO. The following types have the most impact on search visibility and AI citation in 2026.
+Not every Schema.org type matters equally for SEO. The following types have the most practical value for Google Search features in 2026.
 
 ### Article and BlogPosting
 
@@ -92,11 +95,11 @@ Article (and its subtype BlogPosting) markup tells search engines that a page is
 
 Key properties include headline, author (as a Person with name and optionally url), datePublished, dateModified, publisher (as an Organization), image, and description. The dateModified property is particularly important because it signals content freshness to both Google and AI systems.
 
-For AI visibility, Article markup helps LLMs understand the editorial context of your content. An LLM evaluating whether to cite your page can use the author, publication date, and publisher information to assess credibility. Pages with complete Article markup are easier for AI systems to classify, evaluate, and cite.
+Article markup states the author, publication date, and publisher in a form machines cannot misread. That helps Google index those facts correctly. It is not a requirement for AI Overviews or AI Mode, and no AI engine has said it ranks sources on Article markup.
 
 ### FAQ Schema
 
-FAQPage schema marks up pages that contain a list of questions and answers. When Google processes FAQ schema, it can display the questions and answers directly in search results as expandable accordions, significantly increasing the visual footprint of your listing.
+FAQPage schema marks up pages that contain a list of questions and answers. Google used to show these as expandable accordions in results. It no longer does: Google's [changelog](https://developers.google.com/search/updates) says the FAQ rich result stopped appearing in Google Search starting May 7, 2026, and the FAQ documentation was removed in June 2026.
 
 Each question-answer pair is marked up as a Question entity with an acceptedAnswer property:
 
@@ -117,9 +120,7 @@ Each question-answer pair is marked up as a Question entity with an acceptedAnsw
 }
 ```
 
-FAQ schema is exceptionally valuable for AI systems because it provides pre-structured question-answer pairs. An LLM responding to a question can match the user's query against your FAQ questions and extract the corresponding answer with high confidence. This makes FAQ markup one of the most direct paths to AI citation.
-
-Google has tightened eligibility for FAQ rich results, now showing them primarily for authoritative government and health sites. But even when FAQ markup does not trigger a visible rich result, it still helps search engines and AI systems understand your content structure.
+Valid FAQ markup does no harm and describes what is on the page, so there is no need to rip it out. But Google has published nothing saying FAQPage markup improves AI Overview or AI Mode visibility, and it now earns no Google rich result for any site. Don't add FAQ sections just to chase markup.
 
 ### HowTo Schema
 
@@ -127,13 +128,13 @@ HowTo markup structures step-by-step instructions with explicit steps, tools, su
 
 Each step includes a name (the step title), text (the instruction), and optionally an image. The overall HowTo entity can include totalTime, estimatedCost, and supply or tool lists. This level of structure makes your instructional content highly extractable by AI systems, which frequently need to provide step-by-step answers.
 
-Google can display HowTo rich results as expandable step-by-step cards in search results. Even when the rich result does not appear, the structured format helps Google understand the procedural nature of your content and match it to how-to queries.
+Google no longer shows HowTo rich results. Its changelog records that the HowTo structured data documentation was removed in September 2023 because the rich result "is no longer shown in search results, on both desktop and mobile devices." The markup is optional now; clear numbered steps in the visible text matter more.
 
 ### Product Schema
 
 Product markup provides machine-readable information about a product including name, description, brand, price (through an Offer entity), rating (through AggregateRating), review data, availability, and product identifiers like SKU, GTIN, or MPN.
 
-For e-commerce sites, Product schema is essential. It enables rich product results with price, availability, and rating information in Google Shopping and organic results. It also provides AI systems with verified product data they can cite in response to product comparison and recommendation queries.
+For e-commerce sites, Product schema is essential. It enables rich product results with price, availability, and rating information in Google Shopping and organic results. Accurate price and availability markup also helps Google store the right product facts in its index, which is what its AI shopping answers draw on.
 
 The Offer subtype within Product markup specifies pricing details including price, priceCurrency, availability (InStock, OutOfStock, PreOrder), and priceValidUntil. Google uses this information both for rich results and for Google Shopping feeds.
 
@@ -143,7 +144,7 @@ Organization markup establishes your business entity in search engines' knowledg
 
 Place Organization markup on your homepage (or a dedicated about page) to help search engines build your knowledge panel. Proper implementation depends on the [technical SEO](/seo/technical-seo/) foundations covered earlier in this guide. The sameAs property is particularly important: listing your official profiles on LinkedIn, Twitter, Wikipedia, Crunchbase, and other platforms helps search engines and AI systems verify your entity and connect information about you across the web.
 
-For AI systems, Organization markup provides the entity-level context that influences trust assessments. When an LLM encounters your content and checks the publisher's Organization markup, it gains structured information about who you are, how long you have existed, and where else you are referenced online. This context contributes to the authority evaluation that determines whether your content gets cited.
+Organization markup tells Google, in one place, who you are and where your official profiles live. That makes your entity easier to recognise. Trust still comes from what the web says about you, not from the markup itself.
 
 ### BreadcrumbList Schema
 
@@ -180,23 +181,23 @@ Google displays breadcrumb-structured URLs in search results, replacing the raw 
 
 ## Schema for AI Visibility
 
-Beyond the individual schema types, several structured data strategies specifically enhance how AI systems interact with your content. As the [AI SEO shift](/ai-seo-shift/) makes machine-readable data more important than ever, these strategies deserve particular attention.
+Beyond the individual schema types, a few structured data habits make your facts and entities clearer. Keep the [AI SEO shift](/ai-seo-shift/) in perspective, though: Google says no special markup is needed for its AI features, so these are about clarity, not a shortcut.
 
 ### Entity Disambiguation
 
 AI systems need to distinguish between entities that share names. "Apple" could be a fruit, a technology company, or a record label. Schema markup with explicit type declarations and sameAs links to authoritative sources (Wikipedia, Wikidata) helps AI systems correctly identify which entity your content discusses.
 
-For people, using Person schema with identifiers like ORCID, social profiles, or links to authoritative biographies helps AI systems connect your author entities to their broader knowledge base. This contributes to the expertise assessment that influences citation decisions.
+For people, using Person schema with identifiers like ORCID, social profiles, or links to authoritative biographies helps AI systems connect your author entities to their broader knowledge base.
 
 ### Fact Markup and Claims
 
-Schema.org includes types like Claim, ClaimReview, and StatisticalPopulation that let you explicitly mark up factual assertions and their sources. While these types are not widely used for traditional SEO rich results, they provide high-value signals to AI systems that need to evaluate the factual reliability of your content.
+Schema.org includes types like Claim, ClaimReview, and StatisticalPopulation that let you explicitly mark up factual assertions and their sources. ClaimReview powers Google's fact check feature, which is meant for pages that review claims made by others. The other types have no Google rich result.
 
-Marking up statistics with their source, date, and methodology gives AI systems the metadata they need to assess whether your data is current, credible, and citable. Combined with the strategies in our [AI search optimization](/seo/ai-search-optimization/) chapter, structured fact markup can significantly increase your citation rate.
+Marking up statistics with their source, date, and methodology is harmless, but no AI engine has said it rewards this, so treat it as optional. Stating the source and date in the visible text matters more; see our [AI search optimization](/seo/ai-search-optimization/) chapter.
 
 ### Author Authority Markup
 
-Connecting your content to identifiable, credible authors through Person schema is one of the strongest structured data signals for AI visibility. Include the author's name, job title, employer, credentials, and links to their authoritative profiles. When an AI system evaluates whether to cite your content, the author's credentials can be a deciding factor.
+Connecting your content to identifiable authors through Person schema makes authorship unambiguous. Include the author's name, job title, employer, and links to their profiles. Google has not said author markup is a signal for its AI features; the credibility comes from the visible byline and the author's real track record, and the markup just states it clearly.
 
 This aligns with Google's E-E-A-T framework, explored in our [E-E-A-T chapter](/seo/eeat/). Google's quality guidelines emphasize that content on YMYL (Your Money or Your Life) topics should be created by people with relevant expertise. Schema markup makes that expertise machine-readable.
 
@@ -272,7 +273,7 @@ Schema markup is code you add to your web pages that provides search engines and
 
 ### Does schema markup help SEO?
 
-Schema markup does not directly boost rankings, but it enables rich results in Google Search -- enhanced listings with star ratings, prices, FAQ accordions, and other visual elements that significantly increase click-through rates. It also helps AI systems understand and cite your content with higher confidence, making it an increasingly important factor for visibility in both traditional and AI-powered search.
+Schema markup does not directly boost rankings, but it makes pages eligible for rich results in Google Search, such as star ratings, prices and product details. FAQ and HowTo rich results are no longer shown. For AI search, Google says structured data isn't required and no special markup exists; accurate markup simply helps Google index your facts precisely.
 
 ### What is JSON-LD?
 
@@ -286,5 +287,5 @@ Use Google's Rich Results Test (search.google.com/test/rich-results) to check wh
 
 This blog post explores the topics covered in this chapter in more detail:
 
-- [Schema Markup for AI Visibility](/blog/schema-markup-for-ai-visibility/) — A focused guide on using structured data specifically to improve how AI systems discover, evaluate, and cite your content.
+- [Schema Markup for AI Visibility](/blog/schema-markup-for-ai-visibility/) - What structured data does, and doesn't do, for AI search, based on Google's December 2026 guidance.
 - [Best Schema Markup Generator Tools in 2026](/blog/best-schema-markup-generator-tools/) -- Free and paid generators compared, from simple form-based tools to ones built for deeply nested, linked structured data.

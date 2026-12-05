@@ -1,0 +1,18 @@
+{
+	"non-commodity-content": {
+		"hero": {
+			"src": "/images/posts/non-commodity-content-feature.webp",
+			"width": 1280,
+			"height": 720,
+			"bytes": 55862,
+			"alt": "Thumbnail reading Generic tips posts are commodity content, comparing a grey 10 Tips for the Perfect Latte card stamped commodity with an orange We Tested 4 Oat Milks card stamped first-hand. Illustration."
+		},
+		"og": {
+			"src": "/images/posts/non-commodity-content-feature-og.jpg",
+			"width": 1200,
+			"height": 630,
+			"bytes": 79187,
+			"alt": "Thumbnail reading Generic tips posts are commodity content, comparing a grey 10 Tips for the Perfect Latte card stamped commodity with an orange We Tested 4 Oat Milks card stamped first-hand. Illustration."
+		}
+	}
+}

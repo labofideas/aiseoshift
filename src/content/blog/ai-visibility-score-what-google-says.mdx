@@ -1,0 +1,152 @@
+---
+title: "AI Visibility Scores: What Google Says These Tools Can't See"
+description: "At Search Central Live on December 4, 2026, Google told attendees third-party AI tools can't see its internal metrics. What a score measures, and what to check."
+deck: "An AI visibility score is a sample of answers a tool collected, not a reading of Google's data. Google said as much on stage in Zurich, and a Reddit study of tool reviews adds a second warning. Here is how to use these tools without being fooled by them."
+pubDate: 2026-12-08
+category: Tooling
+tags:
+  - AI visibility
+  - AI visibility tools
+  - Google Search Console
+  - AEO
+  - GEO
+author: Shashank Dubey
+featured: false
+faqs:
+  - q: "Are AI visibility scores accurate?"
+    a: "They are accurate about the answers the tool collected and nothing more. A tool runs prompts it chose, from its own location and settings, a set number of times. AI answers change between runs, users and places, so the score is an estimate. Treat it as a trend line for engines you cannot measure any other way, not as a count of what real customers saw."
+  - q: "What did Google say about third-party AI visibility tools?"
+    a: "At Search Central Live in Zurich on December 4, 2026, attendee Aleyda Solis reported a Google slide telling people to carefully evaluate third-party tools and proxy metrics, because they have no access to Google's internal metrics and may not follow its guidelines. That is an attendee summary, not Google's published wording. Google's AI optimization guide separately says many AEO and GEO hacks are not effective or supported by how Google Search works."
+  - q: "Where can I see my real visibility in Google AI Overviews and AI Mode?"
+    a: "In Google Search Console. Since December 1, 2026 the generative AI performance report shows impressions, clicks and average CTR for AI features in Search and Discover. The Insights report is adding AI query groups with impression share, the percentage of AI responses for a topic that linked to your site, shown in five ranges for groups above 100 impressions."
+  - q: "Should I trust Reddit reviews of AEO and AI visibility tools?"
+    a: "Be careful. Graphite, an SEO and AEO agency, studied Reddit discussion of AEO tools from January to September 2026 and flagged 55 percent of the 2,365 users who gave an opinion as likely promoters of a marketing product. Its classifier was right about 75 percent of the time on flagged users, and Graphite's CEO is an investor in one of the top-rated tools."
+  - q: "Are AI visibility tools still worth paying for?"
+    a: "They can be, for the right job. Search Console only covers Google. If your customers ask ChatGPT, Perplexity, Claude or the Gemini app, a tracker is the practical way to watch those answers over time and see which sources they cite. Pay for that coverage and trend data, not for a single score you treat as Google's truth."
+---
+
+An AI visibility score tells you how often a tool saw your brand in AI answers to prompts the tool chose to run. It is not Google's data. At Search Central Live in Zurich on December 4, 2026, attendees reported Google warning that third-party tools have no access to its internal metrics, and Search Console is now the only place you can see real impressions and clicks from AI Overviews and AI Mode.
+
+That does not make the tools useless. It makes them estimates, and you should buy them knowing that.
+
+A quick note on where this site stands. We review AI visibility trackers here, including our [list of the best AI visibility tools](/blog/best-ai-visibility-tools-2026/) and our [AEO and GEO tools roundup](/blog/best-aeo-geo-tools-2026/). This post is not a turn against them. It is the context we would want a friend to have before signing a 12-month contract.
+
+## Key takeaways
+
+- **Google flagged the limit itself.** Attendees at Search Central Live Zurich on December 4, 2026 reported a Google slide saying third-party tools and proxy metrics "have no access to google internal metrics and may not follow their guidelines." This is an attendee report, not published Google wording.
+- **Google's written guide is blunter about tactics.** Its AI optimization guide, updated December 2, 2026, says many AEO and GEO "hacks" "aren't effective or supported by how Google Search actually works."
+- **Search Console is the first-party source for Google.** Since December 1, 2026 it shows AI impressions, clicks and CTR, and it is adding AI query groups with impression share.
+- **Reddit tool reviews are noisy.** Graphite's study flagged 55 percent of Reddit users who reviewed AEO tools as likely promoters, using a language-model classifier with about 75 percent precision.
+- **Tools still earn their keep outside Google.** For ChatGPT, Perplexity, Claude and the Gemini app there is no Search Console. A tracker is how you watch those answers over time.
+
+## What did Google say about AI visibility tools in Zurich?
+
+According to attendees, a Google speaker told the room to evaluate third-party tools and proxy metrics carefully, because those tools cannot see Google's internal data and may not follow Google's guidelines. Google has not published the slide, so everything here comes from people who were in the room on December 4, 2026.
+
+The fullest account is Aleyda Solis's thread, collected by Barry Schwartz in [Search Engine Roundtable's event roundup](https://www.seroundtable.com/google-search-central-live-2026-42683.html). Barry was not at the event himself. In her summary of the "AI in search" session, Aleyda wrote under a point about measurable outcomes: "careful evaluate 3rd party tools and proxy metrics, they have no access to google internal metrics and may not follow their guidelines."
+
+Then a [separate post](https://x.com/aleyda/status/2128786366897008854): "First time ever I see Google warns about third party tools in AI search."
+
+Two parts of that line matter.
+
+**"No access to Google internal metrics."** This is simply true, and Google has said versions of it for years about rank trackers. No outside tool sees which real users were shown an AI Overview, what they typed or whether they clicked. Tools see what their own test prompts returned.
+
+**"May not follow their guidelines."** Our reading: some tools pair a score with recommendations, and some of those recommendations are the tactics Google's own guide says you can ignore. More on that below.
+
+We would not put quotation marks around "Google said" for any of this. The slide wording is second-hand. The written guidance is not.
+
+## What does Google's written guidance say about AEO and GEO tactics?
+
+Google's [guide to optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), last updated December 2, 2026, says the terms AEO and GEO are common online but "many suggested 'hacks' aren't effective or supported by how Google Search actually works." It then lists things you can ignore for Google Search.
+
+The list, in Google's words:
+
+- llms.txt files and other "special" markup, because "Google Search itself doesn't use them."
+- "Chunking" content into tiny pieces.
+- Rewriting content just for AI systems.
+- Seeking inauthentic "mentions," which "isn't as helpful as it might seem."
+- Overfocusing on structured data, which "isn't required for generative AI search."
+
+The guide's recap tells site owners to keep "prioritizing foundational SEO best practices over 'AEO/GEO hacks'" and to "Monitor visibility in Search Console."
+
+That is the practical test for any tool's advice tab. If a dashboard tells you your score will rise once you add an llms.txt file or chop every page into 50-word chunks, that advice is about some engine, maybe, but by Google's own account it is not about Google.
+
+## What can an AI visibility tool actually see?
+
+A tool sees the answers to its own prompts, run from its own accounts, locations and settings, on the days it ran them. It does not see your customers' real questions, their personalised answers, or whether anyone clicked. Search Console sees real Google impressions and clicks, but only for Google.
+
+<img src="/images/posts/ai-visibility-score-what-google-says-inline-1.webp" alt="Side-by-side illustration comparing a third-party AI visibility tool card showing a score of 72 out of 100 built from 50 chosen prompts run 3 times, with a Search Console generative AI card showing real AI impressions, clicks and CTR plus query groups with impression share ranges. Labelled as illustration with sample data." width="1200" height="580" loading="lazy" />
+
+Here is the split we use.
+
+| Question | Third-party AI visibility tool | Google Search Console |
+| --- | --- | --- |
+| Whose questions? | Prompts you or the vendor wrote | Real searches by real users |
+| Which engines? | Often ChatGPT, Perplexity, Gemini, Claude, Copilot, AI Overviews, AI Mode | Google Search and Discover AI features only |
+| Clicks? | No | Yes, since December 1, 2026 |
+| Personalisation and location | One set of test conditions per run | Whatever real users saw |
+| Query detail | Exact prompt text | Query groups only, for privacy |
+| Share of answers | Share of the tool's sampled answers | Impression share in five ranges, groups over 100 impressions |
+| Competitor view | Yes, usually the main selling point | No |
+| Cost | Paid, priced by prompts and engines | Free |
+
+Read the last two rows together. Search Console is free and real, but it will never show you a competitor or a ChatGPT answer. That is the gap tools fill, and it is a real one.
+
+The [December 1, 2026 Search Console announcement](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) defines impression share as "the percentage of Search generative AI responses for a specific query group that included at least one link to your property, out of all generative AI responses for the queries in that group." That is the first-party version of the number most tools sell. It is coarse, but its denominator is every real AI response, not 50 prompts.
+
+One more detail from Zurich helps when you compare the two. Clara Soteras [quoted a Google slide](https://x.com/ClaraSoteras/status/2128825117312467167) on how impressions are counted: "A website impression is counted when a search result link appears in the viewport; clicking is not required, but expanding a result to reveal the link does not count as an impression until it becomes visible." A tool that counts any mention anywhere in a generated answer is measuring something different. Neither number is wrong. They are not the same number.
+
+For a full walk-through of the new report, see our guide to [reading AI clicks, query groups and impression share in Search Console](/blog/search-console-ai-clicks-query-groups-impression-share/).
+
+## Can you trust Reddit reviews of AEO tools?
+
+Not at face value. A November 20, 2026 study by the agency Graphite flagged 55 percent of Reddit users who gave an opinion on an AEO tool as likely promoters of a marketing product. The study has real limits, which Graphite states, so read it as a warning sign rather than a verdict.
+
+The method, from [Graphite's AEO tools research page](https://graphite.io/research/aeo-tools):
+
+- **Sample.** 54 subreddits where AEO is regularly discussed. Graphite searched 1,010,336 posts and 5,641,874 comments from January to September 2026 and found 5,990 posts and 25,392 comments that mention a tool.
+- **Headline number.** "Of the 2,365 users who gave an opinion of an AEO tool or a platform's AEO features, we flag 1,298 (55%) as likely working for or promoting a marketing software product."
+- **Who did the flagging.** Language models, with a user flagged when the model's estimate was at least 50 percent. Graphite reports "75% precision and 98% recall" for promoters, so roughly one in four flagged users may be wrongly flagged.
+- **Hand check.** In a sample of 43 flagged users Graphite reviewed, 12 percent disclosed they were promoting a product, 62 percent promoted one without saying so, and the rest were judged not to be promoters.
+- **Conflict of interest.** Graphite says it does not sell AEO tools, and also that "Ethan Smith is an investor in Peec AI." Smith is Graphite's CEO, and Peec AI is one of three tools tied for the top Reddit score of 66 out of 100, with Otterly AI and SE Ranking.
+
+The most useful line in the study is not the 55 percent. It is what the remaining, non-flagged users said about accuracy. Opinions of the accuracy of visibility numbers were "mostly negative (27 favorable, 143 unfavorable), and no other feature draws as many unfavorable ones." Graphite adds that several users advise people to "treat them as trend, not truth" and to check the numbers by hand.
+
+That matches the advice in our own [AI visibility tools comparison](/blog/best-ai-visibility-tools-2026/): if you trial two tools and get different numbers for the same brand, nothing is broken. They run different prompts, on different days, through different access methods.
+
+## How to check an AI visibility score yourself in 30 minutes
+
+Pick ten real customer questions, run them by hand in Google AI Mode, and compare what you see with the tool's score and with your Search Console query groups. If the three disagree badly, the tool's prompt set is the first thing to question.
+
+Here is the routine with a worked example. Picture a neighbourhood bakery that has been pitched a $99 a month tracker reporting an "AI visibility score of 38." The bakery is hypothetical. The steps are not.
+
+1. **Write ten questions customers actually ask.** Pull them from phone calls, emails, Google Business Profile questions and reviews. For the bakery: "who makes sourdough near me", "gluten-free birthday cake [town]", "bakery open early Sunday [town]".
+2. **Ask the vendor for its prompt list.** If the score is built from prompts like "best bakery brand in the world," it is measuring a market you are not in. A tool that will not show its prompts is selling a number you cannot audit.
+3. **Run your ten questions in AI Mode yourself,** signed out or in a private window, and note whether you are linked or named. Do it twice on different days. If your result flips between runs, you have just seen why every tool samples.
+4. **Open Search Console.** Check the generative AI performance report for AI impressions and clicks over the last three months. When the Insights rollout reaches your property, check whether your core topics appear as query groups and what impression share range they sit in.
+5. **Compare the three readings.** If Search Console shows steady AI impressions and a few clicks on "sourdough" pages but the tool scores you near zero, the tool is not asking the questions your customers ask.
+6. **Decide what you are paying for.** If you need ChatGPT and Perplexity tracking, or competitor comparison, a tool is reasonable. If you only care about Google, start with Search Console and your own checks.
+
+Before you renew, put four questions to the vendor:
+
+1. Which prompts make up my score, and can I edit them?
+2. How many times is each prompt run, from which locations, and how often?
+3. How do you collect Google AI Overviews and AI Mode answers?
+4. Which of your recommendations go beyond Google's AI optimization guide, and why?
+
+A good vendor answers all four without fuss. One that dodges them is asking you to trust a number it will not explain.
+
+## When an AI visibility tool is worth paying for
+
+When you need to watch engines Google's data does not cover, or compare yourself with competitors over time. A tracker is the practical way to see ChatGPT, Perplexity, Claude and Gemini app answers. It is a weak way to measure Google, where Search Console now gives you the real numbers for free.
+
+What we would do, in order:
+
+- **Google first, from Google.** Use the generative AI report and query groups as your baseline for AI Overviews and AI Mode. Our older [guide to Search Console's AI performance report](/blog/google-search-console-ai-performance-report/) and the explainer on [AI clicks in Search Console](/blog/ai-clicks-search-console/) cover the routine.
+- **Other engines, from a tool.** Pick one that shows its prompts, lets you edit them and reports per engine. Our [guide to measuring AI visibility](/blog/how-to-measure-ai-visibility/) explains why a blended cross-engine average describes none of them.
+- **Trends over snapshots.** Read a weekly or monthly line, never a single score in a sales demo.
+- **Hand checks every month.** Ten questions, two runs, written down. Cheap and hard to argue with.
+
+The sales pitch says the score is your AI visibility.
+
+It is a sample. Pay for the sample if you need it. Judge Google by Google's own report.

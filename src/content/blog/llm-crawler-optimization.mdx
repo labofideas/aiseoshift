@@ -3,6 +3,7 @@ title: "LLM Crawler Optimization: How to Make Your Website Readable by AI Search
 description: "A technical guide to optimizing your website for LLM crawlers, GPTBot, ClaudeBot, PerplexityBot, and Google's AI bots."
 deck: "AI companies now operate crawlers that collectively represent over 51 percent of all crawler traffic. If your site blocks them or serves them unstructured content, you are invisible to the fastest-growing search surfaces."
 pubDate: 2026-04-23
+updatedDate: 2026-12-05
 category: Playbooks
 tags:
   - LLM crawlers
@@ -15,6 +16,8 @@ featured: false
 ---
 
 import InlineEditorialImage from '../../components/InlineEditorialImage.astro';
+
+*Update, December 5, 2026: We added a caveat on user-triggered fetchers. Google says its user-triggered fetchers, including Google-Agent, "generally ignore robots.txt rules," and OpenAI says robots.txt rules "may not apply" to ChatGPT-User. We also corrected our description of Google-Extended, which is not a separate crawler.*
 
 AI crawlers and LLM bots, GPTBot, ClaudeBot, Meta-ExternalAgent, Amazonbot, and PerplexityBot, now collectively represent 51.69 percent of all crawler traffic, surpassing traditional search engine crawlers combined. This is not a future trend. It is the current reality.
 
@@ -41,7 +44,8 @@ Every major AI company operates its own web crawlers, each with different purpos
 ### Other major AI crawlers
 
 - **PerplexityBot**, Crawls for Perplexity search. User agent: `PerplexityBot`
-- **Google-Extended**, Google's crawler for Gemini training data (separate from Googlebot)
+- **Google-Extended**, not a crawler but a robots.txt product token. Google's [Google-Extended page](https://developers.google.com/crawling/docs/google-extended) (updated November 24, 2026) says "Google doesn't run a separate 'Google-Extended web crawler'"; Googlebot and other Google crawlers record your Google-Extended setting, which controls Gemini training and grounding outside Search
+- **Google-Agent**, Google's user-triggered agent that browses and acts for a user. Listed among Google's [user-triggered fetchers](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers), which generally ignore robots.txt
 - **Meta-ExternalAgent**, Meta's crawler for AI training
 - **Amazonbot**, Amazon's crawler for Alexa and AI features
 - **Bytespider**, ByteDance's crawler for TikTok AI features
@@ -83,7 +87,7 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-# Block training-only crawlers (optional — prevents
+# Block training-only crawlers (optional, prevents
 # content from entering training datasets without citation)
 User-agent: GPTBot
 Disallow: /
@@ -104,6 +108,16 @@ Sitemap: https://yourdomain.com/sitemap-index.xml
 ```
 
 This approach allows real-time AI agents that cite your content while blocking training crawlers that consume content without direct attribution. It is the balance most publishers adopt in 2026.
+
+### A caveat: user-triggered agents may not read robots.txt at all
+
+The `Allow` lines for user agents like ChatGPT-User and Claude-User are harmless, but don't count on robots.txt to control every agent that fetches a page because a person asked it to.
+
+- **Google.** Its [user-triggered fetchers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers), updated November 27, 2026, says: "Because the fetch was requested by a user, these fetchers generally ignore robots.txt rules." Google-Agent, the agent Google uses "to navigate the web and perform actions upon user request," is on that list. To let it in, Google's [Allow Google-Agent traffic](https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent) guide (November 17, 2026) points you to your CDN, firewall or bot-detection settings, not robots.txt: verify the request against Google's published IP ranges, then skip bot challenges.
+- **OpenAI.** Its [crawler overview](https://developers.openai.com/api/docs/bots) says of ChatGPT-User: "Because these actions are initiated by a user, robots.txt rules may not apply." It tells you to use OAI-SearchBot in robots.txt for search opt-outs.
+- **Anthropic.** Its [crawler help article](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) says Claude-User lets site owners control these user-initiated requests, so for Claude the robots.txt line does matter.
+
+What we'd do: keep robots.txt for the crawlers that honour it (Googlebot, OAI-SearchBot, GPTBot, ClaudeBot, Claude-User, PerplexityBot). For Google-Agent, check that your Cloudflare "block AI bots" setting, security plugin or host firewall isn't challenging it.
 
 ### The full-access approach
 
@@ -259,7 +273,7 @@ The investment is small, updating `robots.txt`, adding `ai.txt`, implementing sc
 
 ### Should I block GPTBot?
 
-It depends on your goals. Blocking GPTBot prevents your content from being used for OpenAI model training. However, you should still allow ChatGPT-User and OAI-SearchBot, which are the agents that actually cite your content in real-time ChatGPT answers. Block training, allow citation, that is the common 2026 approach.
+It depends on your goals. Blocking GPTBot prevents your content from being used for OpenAI model training. However, you should still allow OAI-SearchBot, which OpenAI uses to show sites in ChatGPT search answers. ChatGPT-User fetches pages when a user asks; OpenAI says robots.txt rules may not apply to it, so a robots.txt line is not a reliable control either way. Block training, allow citation, that is the common 2026 approach.
 
 ### What percentage of crawler traffic is AI bots?
 

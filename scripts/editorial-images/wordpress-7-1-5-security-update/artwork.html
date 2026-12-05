@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#141416}
+section{margin:20px}
+
+/* ---------- feature thumbnail ---------- */
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#141416;color:#fff;padding:56px 64px}
+.thumb:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#ea5b2a44,transparent 46%),radial-gradient(circle at 6% 100%,#ffcf3f22,transparent 40%)}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px;color:#f2e9dc}.brand b{color:#ea5b2a}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#ffcf3f;color:#141416;font:900 30px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 84px/.95 "Arial Black",Arial,sans-serif;letter-spacing:-4px;margin-top:22px;text-transform:uppercase;text-shadow:7px 7px 0 #000;max-width:600px}
+.thumb h1 span{color:#ea5b2a}
+.sub{position:absolute;left:64px;bottom:58px;font:700 30px Arial,sans-serif;color:#f2e9dc}.sub s{color:#ffcf3f;text-decoration:none}
+.panel{position:absolute;right:56px;top:118px;width:490px;background:#FBF6EE;color:#141416;border-radius:18px;padding:26px 28px 22px;box-shadow:12px 12px 0 #000;transform:rotate(1.5deg)}
+.panel .t{font:700 18px Arial,sans-serif;color:#555;letter-spacing:1px;text-transform:uppercase}
+.big{display:flex;align-items:baseline;gap:14px;margin-top:10px}
+.big b{font:900 96px/1 "Arial Black",Arial,sans-serif;color:#ea5b2a}
+.big span{font:700 24px Arial,sans-serif}
+.alert{margin-top:14px;background:#141416;color:#fff;border-radius:10px;padding:14px 16px;font:700 19px/1.3 Arial,sans-serif}
+.alert em{font-style:normal;color:#ffcf3f}
+.btn{display:inline-block;margin-top:16px;background:#ea5b2a;color:#fff;font:900 22px "Arial Black",Arial,sans-serif;padding:12px 22px;border-radius:8px;box-shadow:4px 4px 0 #141416}
+.mock{margin-top:12px;font:italic 14px Arial,sans-serif;color:#777}
+
+/* ---------- inline ---------- */
+.inl{width:1200px;height:640px;background:#FBF6EE;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px}
+.inl h2 em{font-style:normal;color:#ea5b2a}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px}
+.stamp{position:absolute;right:52px;top:44px;background:#141416;color:#ffcf3f;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.win{margin-top:24px;background:#fff;border-radius:14px;box-shadow:0 2px 0 #d8cfc2,8px 8px 0 #141416;overflow:hidden;display:grid;grid-template-columns:200px 1fr}
+.side{background:#1d2327;color:#c3c4c7;padding:18px 0;font:400 16px Arial,sans-serif}
+.side div{padding:9px 20px}.side .on{background:#2271b1;color:#fff;font-weight:700}
+.main{padding:22px 28px}
+.main h3{font:400 26px Arial,sans-serif;color:#1d2327}
+.note{margin-top:12px;font:400 16px Arial,sans-serif;color:#50575e}
+.ok{margin-top:14px;border-left:4px solid #00a32a;background:#f0f6f1;padding:12px 14px;font:700 18px Arial,sans-serif;color:#1d2327}
+.auto{margin-top:12px;font:400 16px Arial,sans-serif;color:#1d2327}
+.auto b{color:#00a32a}
+.plist{margin-top:16px;border:1px solid #dcdcde;border-radius:6px}
+.prow{display:grid;grid-template-columns:1fr 210px;padding:10px 14px;border-bottom:1px solid #f0f0f1;font:400 16px Arial,sans-serif}
+.prow:last-child{border-bottom:0}
+.prow.h{font:700 13px Arial,sans-serif;color:#646970;text-transform:uppercase;letter-spacing:.5px}
+.on1{color:#00a32a;font-weight:700}.off1{color:#b32d2e;font-weight:700}
+.foot{position:absolute;left:52px;bottom:26px;font:400 16px Arial,sans-serif;color:#555}
+</style>
+
+<!-- ===================== FEATURE ===================== -->
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / WORDPRESS</div>
+  <div class="badge">WORDPRESS 7.1.5</div>
+  <h1>Update <span>now,</span> not Monday</h1>
+  <div class="panel">
+    <div class="t">Security release, Nov 18, 2026</div>
+    <div class="big"><b>18</b><span>vulnerabilities fixed</span></div>
+    <div class="alert">1 needs <em>no login</em> and could lead to <em>remote code execution</em></div>
+    <div class="btn">Update Now</div>
+    <div class="mock">Illustration. Figures from the WordPress.org release post.</div>
+  </div>
+  <div class="sub">AI is <s>shrinking the patch window</s></div>
+</section>
+
+<!-- ===================== INLINE 1 ===================== -->
+<section class="inl" id="inline1">
+  <div class="stamp">Illustration, not a real site</div>
+  <h2>What <em>"done"</em> looks like after you update</h2>
+  <p class="lede">Dashboard &gt; Updates on core, then the Plugins screen. A made-up bakery site.</p>
+  <div class="win">
+    <div class="side"><div>Dashboard</div><div class="on">Updates</div><div>Posts</div><div>Pages</div><div>Plugins</div><div>Tools</div><div>Settings</div></div>
+    <div class="main">
+      <h3>WordPress Updates</h3>
+      <div class="ok">You have the latest version of WordPress: 7.1.5</div>
+      <div class="auto">This site is automatically kept up to date with <b>maintenance and security releases</b> of WordPress only.</div>
+      <div class="plist">
+        <div class="prow h"><span>Plugin</span><span>Automatic updates</span></div>
+        <div class="prow"><span>Backup plugin</span><span class="on1">Enabled</span></div>
+        <div class="prow"><span>SEO plugin</span><span class="on1">Enabled</span></div>
+        <div class="prow"><span>Contact form plugin</span><span class="on1">Enabled</span></div>
+        <div class="prow"><span>Online ordering plugin</span><span class="off1">Manual, test first</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">Illustration based on WordPress's Updates and Plugins screens. Wording simplified.</div>
+</section>
+</html>

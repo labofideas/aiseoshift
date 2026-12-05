@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>artwork</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Arial,Helvetica,sans-serif;color:#141416}
+section{margin:20px}
+
+/* ---------- feature thumbnail ---------- */
+.thumb{width:1280px;height:720px;position:relative;overflow:hidden;background:#0d0d10;color:#fff;padding:56px 64px}
+.thumb:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 45%,#ea5b2a44,transparent 46%),radial-gradient(circle at 6% 100%,#ffcf3f22,transparent 40%)}
+.thumb>*{position:relative}
+.brand{font:800 26px Arial,sans-serif;letter-spacing:4px;color:#f2e9dc}.brand b{color:#ea5b2a}
+.badge{display:inline-block;margin-top:30px;padding:10px 20px;background:#ffcf3f;color:#0d0d10;font:900 30px "Arial Black",Arial,sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+.thumb h1{font:900 80px/.95 "Arial Black",Arial,sans-serif;letter-spacing:-4px;margin-top:22px;text-transform:uppercase;text-shadow:7px 7px 0 #000;max-width:640px}
+.thumb h1 span{color:#ea5b2a}
+.sub{position:absolute;left:64px;bottom:58px;font:700 30px Arial,sans-serif;color:#f2e9dc}.sub s{color:#ffcf3f;text-decoration:none}
+.panel{position:absolute;right:56px;top:118px;width:480px;background:#FBF6EE;color:#141416;border-radius:18px;padding:24px 26px 20px;box-shadow:12px 12px 0 #000;transform:rotate(1.5deg)}
+.panel .t{font:700 17px Arial,sans-serif;color:#555;letter-spacing:1px;text-transform:uppercase}
+.ua{margin-top:12px;background:#141416;color:#f2e9dc;border-radius:10px;padding:12px 14px;font:400 15px/1.35 "Courier New",monospace}
+.ua b{color:#ffcf3f}
+.cap{margin-top:14px;border:4px solid #ea5b2a;border-radius:12px;padding:14px 16px;background:#fff}
+.cap .h{font:900 22px "Arial Black",Arial,sans-serif;color:#ea5b2a}
+.cap .r{display:flex;align-items:center;gap:12px;margin-top:10px;font:700 18px Arial,sans-serif}
+.cap .r i{width:28px;height:28px;border:3px solid #999;border-radius:4px;display:inline-block}
+.cap .x{position:absolute}
+.flow{display:flex;gap:8px;margin-top:14px;font:700 15px Arial,sans-serif}
+.flow div{flex:1;text-align:center;padding:8px 4px;border-radius:8px;background:#3d3d48;color:#fff}
+.flow div.ok{background:#2f7d4f}
+.flow div.no{background:#ea5b2a}
+.mock{margin-top:12px;font:italic 14px Arial,sans-serif;color:#777}
+
+/* ---------- inline ---------- */
+.inl{width:1200px;height:640px;background:#f2e9dc;padding:44px 52px;position:relative;overflow:hidden}
+.inl h2{font:900 34px "Arial Black",Arial,sans-serif;letter-spacing:-1px;max-width:820px}
+.inl h2 em{font-style:normal;color:#ea5b2a}
+.inl .lede{font:400 19px Arial,sans-serif;color:#44444d;margin-top:8px;max-width:800px}
+.stamp{position:absolute;right:52px;top:44px;background:#0d0d10;color:#ffcf3f;font:700 15px Arial,sans-serif;letter-spacing:1px;padding:8px 12px;border-radius:6px;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
+.col h3{font:900 20px "Arial Black",Arial,sans-serif;margin-bottom:12px}
+.col h3.good{color:#2f7d4f}.col h3.bad{color:#c2410c}
+.rule{display:grid;grid-template-columns:34px 1fr 150px;align-items:center;background:#fff;border-radius:10px;padding:12px 14px;margin-bottom:10px;box-shadow:4px 4px 0 #0d0d10;font:400 16px Arial,sans-serif}
+.rule .n{font:900 18px "Arial Black",Arial,sans-serif;color:#888}
+.rule b{display:block;font:700 16px Arial,sans-serif}
+.rule small{display:block;font:400 13px "Courier New",monospace;color:#555;margin-top:3px}
+.rule .a{text-align:center;font:700 13px Arial,sans-serif;padding:6px 8px;border-radius:6px;text-transform:uppercase;letter-spacing:.4px}
+.a.skip{background:#2f7d4f;color:#fff}.a.block{background:#3d3d48;color:#fff}.a.chal{background:#ffcf3f;color:#0d0d10}
+.rule.hi{outline:4px solid #2f7d4f}
+.rule.dead{opacity:.55;outline:4px dashed #c2410c}
+.verdict{margin-top:6px;font:700 16px Arial,sans-serif}
+.verdict.good{color:#2f7d4f}.verdict.bad{color:#c2410c}
+</style>
+
+<!-- ===================== FEATURE ===================== -->
+<section class="thumb" id="feature">
+  <div class="brand">AISEO<b>SHIFT</b> / CRAWLERS</div>
+  <div class="badge">GOOGLE-AGENT</div>
+  <h1>Is your bot blocker <span>stopping Google?</span></h1>
+  <div class="panel">
+    <div class="t">Request in your logs</div>
+    <div class="ua">Mozilla/5.0 ... (compatible; <b>Google-Agent</b>; +https://developers.google.com/...)</div>
+    <div class="cap"><div class="h">Verify you are human</div><div class="r"><i></i>I'm not a robot</div></div>
+    <div class="flow"><div class="ok">Home</div><div class="ok">Product</div><div class="no">Cart</div><div class="no">Book</div></div>
+    <div class="mock">Illustration. Not a real site or log.</div>
+  </div>
+  <div class="sub">Robots.txt won't control it. <s>Your firewall does.</s></div>
+</section>
+
+<!-- ===================== INLINE 1: rule order ===================== -->
+<section class="inl" id="inline1">
+  <div class="stamp">Illustration</div>
+  <h2>Rule order decides whether <em>Google-Agent</em> gets in</h2>
+  <p class="lede">Google's guide: the allow rule must run before ASN blocks, managed bot rules and AI-agent block policies, and must skip CAPTCHAs too.</p>
+  <div class="cols">
+    <div class="col">
+      <h3 class="good">Works: allow rule first</h3>
+      <div class="rule hi"><span class="n">1</span><div><b>Verified Google-Agent</b><small>UA has Google-Agent AND IP in user-triggered-agents.json</small></div><span class="a skip">Skip challenges</span></div>
+      <div class="rule"><span class="n">2</span><div><b>Cloud / data-centre ASN</b><small>known hosting networks</small></div><span class="a block">Block</span></div>
+      <div class="rule"><span class="n">3</span><div><b>Block AI bots (managed)</b><small>category: AI agents</small></div><span class="a block">Block</span></div>
+      <div class="rule"><span class="n">4</span><div><b>Form submit on /book, /search</b><small>in-page CAPTCHA widget</small></div><span class="a chal">CAPTCHA</span></div>
+      <p class="verdict good">Agent reaches search, cart and booking.</p>
+    </div>
+    <div class="col">
+      <h3 class="bad">Fails: allow rule last</h3>
+      <div class="rule"><span class="n">1</span><div><b>Cloud / data-centre ASN</b><small>known hosting networks</small></div><span class="a block">Block</span></div>
+      <div class="rule"><span class="n">2</span><div><b>Block AI bots (managed)</b><small>category: AI agents</small></div><span class="a block">Block</span></div>
+      <div class="rule"><span class="n">3</span><div><b>Form submit on /book, /search</b><small>in-page CAPTCHA widget</small></div><span class="a chal">CAPTCHA</span></div>
+      <div class="rule dead"><span class="n">4</span><div><b>Verified Google-Agent</b><small>never reached</small></div><span class="a skip">Skip challenges</span></div>
+      <p class="verdict bad">Agent is blocked before the allow rule runs.</p>
+    </div>
+  </div>
+</section>
+</html>
